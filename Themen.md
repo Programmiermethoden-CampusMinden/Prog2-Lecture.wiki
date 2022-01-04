@@ -1,5 +1,3 @@
-# Themen
-
 Eine erste Zeitabschätzung ist in der Tabelle eingetragen. Die passt aber nicht überall -- oft sind die Videos doch (deutlich) länger als die geplante Dauer, d.h. da müssten teilweise Videos/VL noch gestrafft werden oder noch weiter unterteilt werden. 
 
 Eine Reihenfolge soll durch die Gliederung der Tabelle nicht angedeutet werden.
