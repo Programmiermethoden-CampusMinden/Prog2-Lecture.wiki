@@ -33,5 +33,7 @@ Zur Not kann man zur Bewertung auch die Repos lokal clonen, die CI-Scripte lokal
   * (+) einfacher Mechanismus zum Prüfen von innerem Verhalten ohne Vorgabe von Schnittstellen o.ä.
   * (-) Mechanismus muss selbst aufgebaut werden
   * (-) Studis müssen ggf. Build-Skripte mitliefern
+
+  => Framework von Nelson oder "code freak" ([paper](https://doi.org/10.5281/zenodo.5530450), [github](https://github.com/codefreak/codefreak))
  
 * Erheben von Metriken mit Checkstyle, PMD und anderen Tools (vgl. Dietz et al.: "Teaching Clean Code", http://ceur-ws.org/Vol-2066/isee2018paper06.pdf)
