@@ -10,6 +10,8 @@
 * Dungeon-Aufgaben: Aufgabe vor dem Praktikum, Demonstration in der Abgabe; Lerntagebuch
 * Mini-Projekt (letzte drei Wochen)
 
+Alternative Idee: erste Woche Vorstellung von Vorarbeiten für ein Blatt vor der Gruppe und Tutor => "Vor-Testat"; zweite Woche Abgabe der vervollständigten Lösung, Vorkorrektur durch Tutoren und Präsentation vor Dozenten => Punkte für Note; keine Punkte ohne Vor-Testat
+
 
 # Noten
 
@@ -17,6 +19,8 @@
 * Punkte für das Vorstellen der Konzept-Aufgaben in Sprechstunde (bei nicht-voller Punktzahl, aber auch mehr als 0P) => faires Verfahren?
 * Punkte für Dungeon-Aufgaben (Deploy-to-Abgabe, Demonstration)
 * 2x Zwischenprüfung als E-Assessment
+
+PM: Praktikum 65%, Theorie 35%
 
 
 # TBD
