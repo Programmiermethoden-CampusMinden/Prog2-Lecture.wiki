@@ -9,7 +9,7 @@ Studierende gegen ihren Code per Pull-/Merge-Request ab. Dies triggert eine CI-P
 * Studis sollte die Lösungen der anderen Teams und deren Ergebnisse der CI-Pipeline nicht sehen können
 * Auf GH sollte keine Punkte/Noten berechnet werden
 
-# Ideen
+# Ideen (Ablauf)
 
 * Das Vorgaberepo wird als private Kopie für jedes Studi-Team durch die TA bereitgestellt (keinen Fork, da dieser wieder public ist -- stattdessen manuelles Anlegen der Repos und Pushen des Vorgabe-Codes)
 * Die CI-Pipelines sind im Vorgaberepo konfiguriert und damit in der Team-Kopie verfügbar und durch die Studi-Teams aktivierbar
