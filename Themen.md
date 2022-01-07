@@ -7,7 +7,7 @@ In Summe dürfen wir auf max. 30h Vorlesung kommen, in der Praxis werden wir mit
 
 
 
-Thema | Einheit | Dauer: 1110m (18,5h) | Neu | Übungsblatt/Aufgabe | Abhängig von Thema/Aufgabe
+Thema | Einheit | Dauer: (18,5h) | Neu | Übungsblatt/Aufgabe | Abhängig von Thema/Aufgabe
 -- | -- | -- | -- | -- | --
 Orga | Orga | 40 |   |   |  
 Orga | Rückblick | 20 |   |   |  
