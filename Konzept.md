@@ -38,3 +38,6 @@ PM: Praktikum 65%, Theorie 35%
     * Theoretischer Teil: 2x (kürzere) Zwischenprüfung im ersten Zeitraum, 1x längere Prüfung im zweiten Zeitraum
    
 
+# Fernziel
+
+* Selbstgesteuertes Lernen: Es gibt verschiedene Themenstacks mit zugeordneten Aufgaben. Jeder Aufgabe sind ein oder mehrere Vorlesungsthemen zugeordnet. Jede Woche müssen die Studis X Aufgaben abgeben (automatisches Grading plus kurze mdl. Prüfung im Praktikum), können sich aber bei der Wahl relativ frei bewegen. Insgesamt müssen X Aufgaben abgegeben und bestanden werden.
