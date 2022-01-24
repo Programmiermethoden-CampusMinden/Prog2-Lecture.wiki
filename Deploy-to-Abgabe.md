@@ -18,6 +18,9 @@ Studierende gegen ihren Code per Pull-/Merge-Request ab. Dies triggert eine CI-P
   * Falls möglich: Feedback durch TA in den Pull-/Merge-Requests(?)
 * Bei Deadline: Pull-/Merge-Requests werden von TA "akzeptiert" (gemergt), dabei läuft noch einmal die CI-Pipeline
 * Lokal: Skript, welches die Ergebnisse der CI-Pipelines aus den Team-Repos extrahiert und lokal als CSV/JSON/XML ablegt (relevante Aspekte, anonyme User-Namen)
+    * Punkte können auch **manuell** von TA in Excel-Tabelle übertragen werden
+    * Ergebnisse (Log, Artefakte) bleiben im PR/MR erhalten => Speicherdauer hochdrehen im GH/GL
+    * Tabelle/Maßstab für Übersetzung Tests+Metriken => Punkte für TA
 * Lokal: Tabelle mit Übersetzung von anonymen User-Namen zu Studi (erst bei Anmeldung der Studis zur Prüfung?)
 
 Diese Lösung funktioniert sowohl mit Github-Repos als Repos im internen Gitlab und (mit Einschränkungen) sogar mit einer Abgabe über ILIAS. 
