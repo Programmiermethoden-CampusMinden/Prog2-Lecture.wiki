@@ -55,6 +55,7 @@ Misc | Enumerationen | 20 |   |   |   |  
 Misc | Annotationen (+Lombok??) | 30 |   |   |   |  
 Misc | Reflection | 30 |   |   |   |  
 Misc | Serialisierung | 20 | x |   |   |  
+Misc | Exception | 15 | x |   |   |  
   |   |   |   |   |   |  
 GUI | Swing | 20 |   | Lexer/Editor  |   |  
 GUI | Java2D | 20 |   |   |   |  
