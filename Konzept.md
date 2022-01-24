@@ -1,7 +1,7 @@
 # Vorlesung als Flipped Classroom
   
 * Skript, Videos, Selbsttests (Kahoots) im Vorfeld bereitgestellt
-* Sprechstunde: gemeinsames Lösen von Rätseln
+* Sprechstunde: gemeinsames Lösen von Rätseln, evtl. kurze Einheit (neues Material ergänzend/vertiefend)
 
 
 # Praktikum
