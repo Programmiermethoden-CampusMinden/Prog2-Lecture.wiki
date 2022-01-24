@@ -5,7 +5,6 @@ Eine Reihenfolge soll durch die Gliederung der Tabelle nicht angedeutet werden.
 In Summe dürfen wir auf max. 30h Vorlesung kommen, in der Praxis werden wir mit 13x 90' = 20h die Grenze erreichen (Feiertage und erste/letzte Woche mit eingerechnet).
 
 
-
 Thema       | Einheit                                        | Dauer: (18,75h) | Neu | Übungsblatt/Aufgabe (Konzept-Aufgaben) | Übungsblatt/Aufgabe (Dungeon) | Abhängig von Thema/Aufgabe
 ------------|------------------------------------------------|-----------------|-----|----------------------------------------|-------------------------------|---------------------------
 Orga        | Orga                                           | 40              |     |                                        |                               |
@@ -72,9 +71,3 @@ Concurrency | Threads3: High-Level Konzepte                  | 15              |
             |                                                |                 |     |                                        |                               |
 Database    | JDBC                                           | 20              | x   |                                        |                               |
             |                                                |                 |     |                                        |                               |
-
-
-
-
-
-
