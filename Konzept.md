@@ -15,7 +15,7 @@ Alternative Idee: erste Woche Vorstellung von Vorarbeiten für ein Blatt vor der
 
 # Noten
 
-* Punkte für Konzept-Aufgaben (Deploy-to-Abgabe)
+* Punkte für Konzept-Aufgaben (Deploy-to-Abgabe, ILIAS/Kahoot)
     * Einfluss auf Note?
     * "Nur" Testat?
     * Voraussetzung für die Abgabe/Bewertung der Dungeon-Aufgaben?
