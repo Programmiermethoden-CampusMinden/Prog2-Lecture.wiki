@@ -12,6 +12,7 @@ Studierende gegen ihren Code per Pull-/Merge-Request ab. Dies triggert eine CI-P
 # Ideen (Ablauf)
 
 * Das Vorgaberepo wird als private Kopie für jedes Studi-Team durch die TA bereitgestellt (keinen Fork, da dieser wieder public ist -- stattdessen manuelles Anlegen der Repos und Pushen des Vorgabe-Codes)
+    * TA sind Admin, Studis bekommen nur Developer-Rechte (können nur Feature-Branches und PR/MR aufmachen)
 * Die CI-Pipelines sind im Vorgaberepo konfiguriert und damit in der Team-Kopie verfügbar und durch die Studi-Teams aktivierbar
 * Pull-/Merge-Requests gehen gegen die Master-Branches der Team-Repos => Studis bekommen unmittelbares Feedback in ihrem eigenen Repo
   * Falls möglich: Feedback durch TA in den Pull-/Merge-Requests(?)
