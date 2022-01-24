@@ -6,7 +6,7 @@ In Summe dürfen wir auf max. 30h Vorlesung kommen, in der Praxis werden wir mit
 
 
 
-Thema | Einheit | Dauer: (18,5h) | Neu | Übungsblatt/Aufgabe (Konzept-Aufgaben) | Übungsblatt/Aufgabe (Dungeon) | Abhängig von Thema/Aufgabe
+Thema | Einheit | Dauer: (18,75h) | Neu | Übungsblatt/Aufgabe (Konzept-Aufgaben) | Übungsblatt/Aufgabe (Dungeon) | Abhängig von Thema/Aufgabe
 -- | -- | -- | -- | -- | -- | --
 Orga | Orga | 40 |   |   |   |  
 Orga | Rückblick | 20 |   |   |   |  
