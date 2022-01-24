@@ -32,7 +32,7 @@ PM: Praktikum 65%, Theorie 35%
 * Lt. Antrag: Rätsel/Fallbeispiele in Sprechstunde in Breakout-Session bearbeiten:
   * Konzept-Aufgaben hier mit integrieren?
 
-* Lt. Antrag: Begleitende Selbsttests (ILIAS, Code via Deploy-to-Abgabe):
+* Lt. Antrag: Begleitende Selbsttests (ILIAS/Kahoot, Code via Deploy-to-Abgabe):
   * Konzept-Aufgaben hier mit integrieren?
 
 * Lt. Antrag: E-Assessment: 2..3 Zwischenprüfungen statt 1x Klausur
