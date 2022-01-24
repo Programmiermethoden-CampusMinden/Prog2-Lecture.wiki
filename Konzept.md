@@ -16,11 +16,14 @@ Alternative Idee: erste Woche Vorstellung von Vorarbeiten für ein Blatt vor der
 # Noten
 
 * Punkte für Konzept-Aufgaben (Deploy-to-Abgabe)
+    * Einfluss auf Note?
+    * "Nur" Testat?
 * Punkte für das Vorstellen der Konzept-Aufgaben in Sprechstunde (bei nicht-voller Punktzahl, aber auch mehr als 0P) => faires Verfahren?
 * Punkte für Dungeon-Aufgaben (Deploy-to-Abgabe, Demonstration)
-* 2x Zwischenprüfung als E-Assessment
+* Theoretischer Teil: 2x Zwischenprüfung als E-Assessment
 
 PM: Praktikum 65%, Theorie 35%
+
 
 
 # TBD
