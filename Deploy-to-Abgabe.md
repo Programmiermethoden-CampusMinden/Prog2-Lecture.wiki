@@ -15,7 +15,7 @@ Studierende gegen ihren Code per Pull-/Merge-Request ab. Dies triggert eine CI-P
 * Die CI-Pipelines sind im Vorgaberepo konfiguriert und damit in der Team-Kopie verfügbar und durch die Studi-Teams aktivierbar
 * Pull-/Merge-Requests gehen gegen die Master-Branches der Team-Repos => Studis bekommen unmittelbares Feedback in ihrem eigenen Repo
   * Falls möglich: Feedback durch TA in den Pull-/Merge-Requests(?)
-* Bei Deadline: Pull-/Merge-Requests werden von TA "akzeptiert" (germergt), dabei läuft noch einmal die CI-Pipeline
+* Bei Deadline: Pull-/Merge-Requests werden von TA "akzeptiert" (gemergt), dabei läuft noch einmal die CI-Pipeline
 * Lokal: Skript, welches die Ergebnisse der CI-Pipelines aus den Team-Repos extrahiert und lokal als CSV/JSON/XML ablegt (relevante Aspekte, anonyme User-Namen)
 * Lokal: Tabelle mit Übersetzung von anonymen User-Namen zu Studi (erst bei Anmeldung der Studis zur Prüfung?)
 
