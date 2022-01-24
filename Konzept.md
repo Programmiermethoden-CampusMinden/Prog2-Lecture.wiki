@@ -18,6 +18,7 @@ Alternative Idee: erste Woche Vorstellung von Vorarbeiten für ein Blatt vor der
 * Punkte für Konzept-Aufgaben (Deploy-to-Abgabe)
     * Einfluss auf Note?
     * "Nur" Testat?
+    * Voraussetzung für die Abgabe/Bewertung der Dungeon-Aufgaben?
 * Punkte für das Vorstellen der Konzept-Aufgaben in Sprechstunde (bei nicht-voller Punktzahl, aber auch mehr als 0P) => faires Verfahren?
 * Punkte für Dungeon-Aufgaben (Deploy-to-Abgabe, Demonstration)
 * Theoretischer Teil: 2x Zwischenprüfung als E-Assessment
