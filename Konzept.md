@@ -1,6 +1,6 @@
 # Vorlesung als Flipped Classroom
   
-* Skript, Videos, Selbsttests im Vorfeld bereitgestellt
+* Skript, Videos, Selbsttests (Kahoots) im Vorfeld bereitgestellt
 * Sprechstunde: gemeinsames Lösen von Rätseln
 
 
