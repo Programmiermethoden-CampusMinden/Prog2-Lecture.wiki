@@ -7,7 +7,7 @@ In Summe dürfen wir auf max. 30h Vorlesung kommen, in der Praxis werden wir mit
 
 Thema | Einheit | Dauer: (18,75h) | Neu | Übungsblatt/Aufgabe (Konzept-Aufgaben) | Übungsblatt/Aufgabe (Dungeon) | Abhängig von Thema/Aufgabe
 -- | -- | -- | -- | -- | -- | --
-Orga | Orga | 40 |   |   |   |  
+Orga | Orga | 40 |   |   |1.1 PM-Dungeon, 1.2 Held, 2.3 Kampf-System, 4.3 Fallen, 6.1 Fernkampf|  
 Orga | Rückblick | 20 |   |   |   |  
 Orga | Prüfungsvorbereitung | 20 |   |   |   |  
   |   |   |   |   |   |  
@@ -19,27 +19,27 @@ Git | Git5: Remote | 30 |   |   |   |  
 Git | Git6: Workflows | 25 |   |   |   |  
 Git | Git7: Bisect | 10 |   |   |   |  
   |   |   |   |   |   |  
-Pattern | Factory- (Method-) Pattern | 25 |   |   |   |  
-Pattern | Visitor-Pattern | 15 |   |   |   |  
-Pattern | Observer-Pattern | 15 |   |   |   |  
-Pattern | Strategy-Pattern | 15 |   |   |   |  
+Pattern | Factory- (Method-) Pattern | 25 |   |    |2.2 Einfache Monster, (4.1 HUD?)|  
+Pattern | Visitor-Pattern | 15 |   |   |5.1 Quests|  
+Pattern | Observer-Pattern | 15 |   |   |4.2 Erfahrung und Skills, 5.1 Quests|  
+Pattern | Strategy-Pattern | 15 |   |   |6.2 Schlaue Monster|  
 Pattern | Template-Method-Pattern | 15 | x | Lexer/Editor  |   |  
   |   |   |   |   |   |  
-Methods | Logging | 15 |   |   |   |  
+Methods | Logging | 15 |   |    |2.1 Logging|  
 Methods | Debugging | 15 | x |   |   |  
   |   |   |   |   |   |  
-Testing | JUnit1: Basics | 30 |   |   |   |  
+Testing | JUnit1: Basics | 30 |   |   |5.2 JUnit|  
 Testing | JUnit2: Testfall-Ermittlung | 30 |   |   |   |  
 Testing | Mockito: Mocking | 20 | x |   |   |  
   |   |   |   |   |   |  
 Clean Code | Javadoc | 10 | x |   |   |  
 Clean Code | Bad Smells / Metrics / Tools (Checkstyle, PMD) | 35 |   |   |   |  
-Clean Code | Refactoring | 35 |   |   |   |  
+Clean Code | Refactoring | 35 |   |   |6.3 Refactoring|  
   |   |   |   |   |   |  
-Generics | Generics1: Klassen & Methoden | 25 |   | Bundesliga  |   |  
-Generics | Generics2: Bounds & Wildcards | 20 |   | Bundesliga  |   |  
-Generics | Generics3: Type Erasure | 20 |   | Bundesliga  |   |  
-Generics | Generics4: Polymorphie | 15 |   | Bundesliga  |   |  
+Generics | Generics1: Klassen & Methoden | 25 |   | Bundesliga  |3.x Items/Inventar/Taschen|  
+Generics | Generics2: Bounds & Wildcards | 20 |   | Bundesliga  |3.x Items/Inventar/Taschen|  
+Generics | Generics3: Type Erasure | 20 |   | Bundesliga  |3.x Items/Inventar/Taschen(?)|  
+Generics | Generics4: Polymorphie | 15 |   | Bundesliga  |3.x Items/Inventar/Taschen|  
   |   |   |   |   |   |  
 Modern Java | Defaultmethoden | 20 |   |   |   |  
 Modern Java | Funktionsinterfaces & Lambdas | 10 |   |   |   |  
