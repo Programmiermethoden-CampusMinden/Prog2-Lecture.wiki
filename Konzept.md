@@ -5,22 +5,36 @@
 
 
 # Praktikum
-  
-* Konzept-Aufgaben: Abgabe vor der Sprechstunde, Diskussion in Sprechstunde => Einüben der Konzepte
-* Dungeon-Aufgaben: Aufgabe vor dem Praktikum, Demonstration in der Abgabe; Lerntagebuch
-* Mini-Projekt (letzte drei Wochen)
+* Aufgaben werden verschiedenen Pools zugeordnet. 
+    * Pool A,B,C beinhalten typische Dungeonaufgaben
+    * Pool P beinhaltet zwei Projekte
+    * Pool K beinhaltet die Konzeptaufgaben (jede Woche wird eine neue Hinzugefügt) 
+* Aus jedem Pool müssen mindestens 50% der Punkte geholt werden, um das Testat zu bekommen.
+* Mit Ausnahme von Pool K können alle Aufgaben in beliebiger Reihenfolge bearbeitet werden.
+* Aufgaben aus dem Pool K haben ein festes Abgabedatum und werden mithilfe der Toolchain kontrolliert
+    * Ergebnisse können eine Woche lang angefochten werden.
+* Aufgaben aus den Pool A,B,C,P werden im Praktikum vorgestellt. 
+* Jede Woche sollten 10-Punkte aus den Pools A,B und C (zusammen geholt werden). 
+* Nicht voll bepunktete Lösungen können zu der nächsten Woche verbessert werden.
+    * Feedback wird im Repo der Studies abgespeichert. 
+* Jede Woche können maximal 15-Punkte aus dem Pool A,B und C geholt werden (zusammen). 
+* Die Projekte sind für zwei Wochen geplant und geben jeweils 20-Punkte.
 
-Alternative Idee: erste Woche Vorstellung von Vorarbeiten für ein Blatt vor der Gruppe und Tutor => "Vor-Testat"; zweite Woche Abgabe der vervollständigten Lösung, Vorkorrektur durch Tutoren und Präsentation vor Dozenten => Punkte für Note; keine Punkte ohne Vor-Testat
+* Nachdem die Themen in der Vorlesung behandelt wurden wird Code-Stile, Logging, JUnit und Javadoc als Voraussetzung betrachtet und ggf. mit Punktabzug durchgesetzt.
+* Aufteilung: Pool A+B+C+P=50% Pool K=50%
 
+Für die Konzeptaufgaben wird jeder Studierendengruppe ein privates Repository gegeben, welches die Vorgaben enthält.
+In diesem Repo lösen die Studierenden die Aufgaben. Sie haben keine schreibrechte auf dem master.
+Ihre Aufgaben geben sie dann als PR in den Master ab. Alle Änderungen nach der Deadline werden nicht berücksichtig.
+Die Tutoren laufen dann am ende nochmal über die Repos und Sammeln die Ergebnisse ein.
+Zu jeder Konzeptaufgabe gehört ein Projekttagebuch. Die genaue Form müssen wir noch diskutieren.
+
+Für das Dungeon forken die Studis sich das desktop-repo. Die Dungeonaufgben werden wie üblich im Praktikum vorgestellt.
 
 # Noten
 
-* Punkte für Konzept-Aufgaben (Deploy-to-Abgabe, ILIAS/Kahoot)
-    * Einfluss auf Note?
-    * "Nur" Testat?
-    * Voraussetzung für die Abgabe/Bewertung der Dungeon-Aufgaben?
-* Punkte für das Vorstellen der Konzept-Aufgaben in Sprechstunde (bei nicht-voller Punktzahl, aber auch mehr als 0P) => faires Verfahren?
-* Punkte für Dungeon-Aufgaben (Deploy-to-Abgabe, Demonstration)
+* Praktischer Teil: Summe aller Punkte
+    * 100% = Anzahl der Wochen*10-Punkte - 10-Punkte 
 * Theoretischer Teil: 2x Zwischenprüfung als E-Assessment
 
 PM: Praktikum 65%, Theorie 35%
