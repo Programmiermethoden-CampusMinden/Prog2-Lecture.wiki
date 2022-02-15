@@ -6,27 +6,27 @@
 
 # Praktikum
 * Aufgaben werden verschiedenen Pools zugeordnet. 
-    * Pool A,B,C beinhalten typische Dungeonaufgaben
+    * Pool A, B, C beinhalten typische Dungeonaufgaben
     * Pool P beinhaltet zwei Projekte
-    * Pool K beinhaltet die Konzeptaufgaben (jede Woche wird eine neue Hinzugefügt) 
+    * Pool K beinhaltet die Konzeptaufgaben (jede Woche wird eine neue hinzugefügt) 
 * Aus jedem Pool müssen mindestens 50% der Punkte geholt werden, um das Testat zu bekommen.
 * Mit Ausnahme von Pool K können alle Aufgaben in beliebiger Reihenfolge bearbeitet werden.
 * Aufgaben aus dem Pool K haben ein festes Abgabedatum und werden mithilfe der Toolchain kontrolliert
     * Ergebnisse können eine Woche lang angefochten werden.
-* Aufgaben aus den Pool A,B,C,P werden im Praktikum vorgestellt. 
-* Jede Woche sollten 10-Punkte aus den Pools A,B und C (zusammen geholt werden). 
+* Aufgaben aus den Pool A, B, C, P werden im Praktikum vorgestellt. 
+* Jede Woche sollten 10-Punkte aus den Pools A, B und C (zusammen geholt werden). 
 * Nicht voll bepunktete Lösungen können zu der nächsten Woche verbessert werden.
     * Feedback wird im Repo der Studies abgespeichert. 
-* Jede Woche können maximal 15-Punkte aus dem Pool A,B und C geholt werden (zusammen). 
+* Jede Woche können maximal 15-Punkte aus dem Pool A, B und C geholt werden (zusammen). 
 * Die Projekte sind für zwei Wochen geplant und geben jeweils 20-Punkte.
 
-* Nachdem die Themen in der Vorlesung behandelt wurden wird Code-Stile, Logging, JUnit und Javadoc als Voraussetzung betrachtet und ggf. mit Punktabzug durchgesetzt.
+* Nachdem die Themen in der Vorlesung behandelt wurden, wird Code-Stile, Logging, JUnit und Javadoc als Voraussetzung betrachtet und ggf. mit Punktabzug durchgesetzt.
 * Aufteilung: Pool A+B+C+P=50% Pool K=50%
 
 Für die Konzeptaufgaben wird jeder Studierendengruppe ein privates Repository gegeben, welches die Vorgaben enthält.
 In diesem Repo lösen die Studierenden die Aufgaben. Sie haben keine schreibrechte auf dem master.
 Ihre Aufgaben geben sie dann als PR in den Master ab. Alle Änderungen nach der Deadline werden nicht berücksichtig.
-Die Tutoren laufen dann am ende nochmal über die Repos und Sammeln die Ergebnisse ein.
+Die Tutoren laufen dann am Ende nochmal über die Repos und Sammeln die Ergebnisse ein.
 Zu jeder Konzeptaufgabe gehört ein Projekttagebuch. Die genaue Form müssen wir noch diskutieren.
 
 Für das Dungeon forken die Studis sich das desktop-repo. Die Dungeonaufgben werden wie üblich im Praktikum vorgestellt.
