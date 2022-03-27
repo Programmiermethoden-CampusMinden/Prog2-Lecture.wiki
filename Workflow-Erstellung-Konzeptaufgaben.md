@@ -61,9 +61,13 @@ Für die Übertragung der Musterlösung für die Tutoren in Homework-Solutions o
 
 **Konvention**: Wenn das bearbeitete Ticket "Konzeptaufgabe: JUnit Basics" heisst, dann heisst der neue Branch "`junit_basics`" und entsprechend der PR "Add: Konzeptaufgabe JUnit Basics". (Leerzeichen werden durch einen Unterstrich ersetzt, Kommas und der Text "Konzeptaufgabe: " weggelassen und alle Zeichen auf Kleinschreibung umgestellt.)
 
-In diesem PR stellen die Tutoren ihre Lösung für die Konzept-Aufgaben (Java-Sourcecode, JUnit-Tests, Gradle-Skript, evtl. weitere Artefakte) in einem neuen Ordner (Top-Level) zum Mergen bereit. Die Namenskonvention ist dabei wieder "`junit_basics/`", wenn das bearbeitete Ticket "Konzeptaufgabe: JUnit Basics" ist. In Dungeon-Solutions wird dagegen in einer Ordner-Struktur analog zum Desktop-Repo gearbeitet (d.h. `code/desktop/...`) und passende Packages genutzt.
+In diesem PR stellen die Tutoren ihre Lösung plus die Aufgabe und Vorgaben für die Konzept-Aufgaben in einem neuen Ordner (Top-Level) `aufgabe/` zum Mergen bereit. Die Namenskonvention für den Ordner `aufgabe/` ist dabei wieder "`junit_basics/`", wenn das bearbeitete Ticket "Konzeptaufgabe: JUnit Basics" ist. In diesem Ordner gibt es eine weitere Struktur: `aufgabe/aufgabe.md`, `aufgabe/vorgabe/`, `aufgabe/loesung/`, d.h. bezogen auf das Beispiel wäre dies `junit_basics/junit_basics.md`, `junit_basics/vorgabe/`, `junit_basics/loesung/`.
+
+In Dungeon-Solutions wird dagegen in einer Ordner-Struktur analog zum Desktop-Repo gearbeitet (d.h. `code/desktop/...`) und passende Packages genutzt.
 
 Der PR wird von den Erstellern zum Review und zum weiteren Bearbeiten(!) an @cagix und @AMatutat zugewiesen. In Homework-Solutions und Dungeon-Solutions werden die PR durch @AMatutat oder @Tobias321 gemergt.
+
+**Hinweis**: Auch wenn es gegen das Single-Source-of-Information-Prinzip verstößt, sollen für die Lösung alle Artefakte gemeinsam eingecheckt werden (Aufgabe, Vorgabe, Lösung)! Dadurch hat man für eine Aufgabe alles an einer Stelle und entsprechend mehr/leichteren Überblick. Nachteilig ist, dass man manuell die Vorgabe- und Lecture-Repos synchron halten muss.
 
 
 ## Workflow Core-Team
