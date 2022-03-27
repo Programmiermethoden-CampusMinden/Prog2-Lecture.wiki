@@ -17,9 +17,9 @@ Die Lösungen werden in Homework-Solutions gesammelt und für die Tutoren bereit
 
 ## Workflow Tutoren
 
-### Markdown-Schnipsel für die Konzept-Aufgaben
-
 Die Tutoren haben für ihre Aufgaben in ihren eigenen Repos eine Aufgabenstellung (Markdown), eine Vorgabe und eine Musterlösung erstellt und abgestimmt.
+
+### Markdown-Schnipsel für die Konzept-Aufgaben
 
 Für die Übertragung der Aufgabe in das Lecture-Repo erstellt jeder Tutor einen Branch in PM-Lecture (ausgehend vom aktuellen `master`) plus einen Pull-Request (vom neuen Feature-Branch zurück in den `master` im Lecture-Repo).
 
