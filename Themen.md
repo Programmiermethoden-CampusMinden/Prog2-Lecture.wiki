@@ -4,4 +4,4 @@ Eine Reihenfolge soll durch die Gliederung der Tabelle nicht angedeutet werden.
 
 In Summe dürfen wir auf max. 30h Vorlesung kommen, in der Praxis werden wir mit 13x 90' = 20h die Grenze erreichen (Feiertage und erste/letzte Woche mit eingerechnet).
 
-**Tabelle entfernt -- vgl. [`data/planung_pm.xlsx`](https://github.com/PM-Dungeon/PM-Lecture/blob/planung/planung_pm.xlsx) bis die Planung finalisiert ist**
+**Tabelle entfernt -- vgl. [`planung_pm.xlsx`](https://github.com/PM-Dungeon/PM-Lecture/blob/master/planung_pm.xlsx) bis die Planung finalisiert ist**
