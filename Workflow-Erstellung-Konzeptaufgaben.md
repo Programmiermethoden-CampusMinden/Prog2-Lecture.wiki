@@ -2,7 +2,7 @@
 
 1. Vorlesungs-Repo (public):  [PM-Lecture](https://github.com/PM-Dungeon/PM-Lecture)
 2. Vorgabe-Repo (public): [Assignment-Stubs](https://github.com/PM-Dungeon/Assignment-Stubs)
-3. Musterlösungs-Repo (private): [Homework-Solutions](https://github.com/PM-Dungeon/Homework-Solutions) (Konzept-Aufgaben) und [Dungeon-Solution](https://github.com/PM-Dungeon/Dungeon-Solution) (Dungeon-Aufgaben)
+3. Musterlösungs-Repo (private): [Homework-Solutions](https://github.com/PM-Dungeon/Homework-Solutions) (Konzept-Aufgaben) und [Dungeon-Solutions](https://github.com/PM-Dungeon/Dungeon-Solutions) (Dungeon-Aufgaben)
 
 
 ## Idee
@@ -57,13 +57,13 @@ Der PR wird von den Erstellern zum Review und zum weiteren Bearbeiten(!) an @cag
 
 ### Musterlösung für die Konzept-Aufgaben
 
-Für die Übertragung der Musterlösung für die Tutoren in Homework-Solutions oder Dungeon-Solution erstellt jeder Tutor einen Branch in Homework-Solutions oder Dungeon-Solution (ausgehend vom aktuellen `master`) plus einen Pull-Request (vom neuen Feature-Branch zurück in den `master`).
+Für die Übertragung der Musterlösung für die Tutoren in Homework-Solutions oder Dungeon-Solution erstellt jeder Tutor einen Branch in Homework-Solutions oder Dungeon-Solutions (ausgehend vom aktuellen `master`) plus einen Pull-Request (vom neuen Feature-Branch zurück in den `master`).
 
 **Konvention**: Wenn das bearbeitete Ticket "Konzeptaufgabe: JUnit Basics" heisst, dann heisst der neue Branch "`junit_basics`" und entsprechend der PR "Add: Konzeptaufgabe JUnit Basics". (Leerzeichen werden durch einen Unterstrich ersetzt, Kommas und der Text "Konzeptaufgabe: " weggelassen und alle Zeichen auf Kleinschreibung umgestellt.)
 
-In diesem PR stellen die Tutoren ihre Lösung für die Konzept-Aufgaben (Java-Sourcecode, JUnit-Tests, Gradle-Skript, evtl. weitere Artefakte) in einem neuen Ordner (Top-Level) zum Mergen bereit. Die Namenskonvention ist dabei wieder "`junit_basics/`", wenn das bearbeitete Ticket "Konzeptaufgabe: JUnit Basics" ist. In Dungeon-Solution wird dagegen in einer Ordner-Struktur analog zum Desktop-Repo gearbeitet (d.h. `code/desktop/...`) und passende Packages genutzt.
+In diesem PR stellen die Tutoren ihre Lösung für die Konzept-Aufgaben (Java-Sourcecode, JUnit-Tests, Gradle-Skript, evtl. weitere Artefakte) in einem neuen Ordner (Top-Level) zum Mergen bereit. Die Namenskonvention ist dabei wieder "`junit_basics/`", wenn das bearbeitete Ticket "Konzeptaufgabe: JUnit Basics" ist. In Dungeon-Solutions wird dagegen in einer Ordner-Struktur analog zum Desktop-Repo gearbeitet (d.h. `code/desktop/...`) und passende Packages genutzt.
 
-Der PR wird von den Erstellern zum Review und zum weiteren Bearbeiten(!) an @cagix und @AMatutat zugewiesen. In Homework-Solutions und Dungeon-Solution werden die PR durch @AMatutat oder @Tobias321 gemergt.
+Der PR wird von den Erstellern zum Review und zum weiteren Bearbeiten(!) an @cagix und @AMatutat zugewiesen. In Homework-Solutions und Dungeon-Solutions werden die PR durch @AMatutat oder @Tobias321 gemergt.
 
 
 ## Workflow Core-Team
