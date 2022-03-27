@@ -9,19 +9,26 @@
     * Pool A, B, C beinhalten typische Dungeonaufgaben
     * Pool P beinhaltet zwei Projekte
     * Pool K beinhaltet die Konzeptaufgaben (jede Woche wird eine neue hinzugefügt) 
-* Aus jedem Pool müssen mindestens 50% der Punkte geholt werden, um das Testat zu bekommen.
+* Aus jedem Pool müssen mindestens 50% der Punkte geholt werden, um die Prüfungsleistung zu bestehen:
+    *   "Pool A" mit max. 28 Punkten (mind. 14 Punkte zum Bestehen)
+    *   "Pool B" mit max. 22 Punkten (mind. 11 Punkte zum Bestehen)
+    *   "Pool C" mit max. 30 Punkten (mind. 15 Punkte zum Bestehen)
+    *   "Pool P" mit max. 40 Punkten (mind. 15 Punkte zum Bestehen)
+    *   "Pool K" mit max. 100 Punkten (mind. 50 Punkte zum Bestehen)
 * Mit Ausnahme von Pool K können alle Aufgaben in beliebiger Reihenfolge bearbeitet werden.
 * Aufgaben aus dem Pool K haben ein festes Abgabedatum und werden mithilfe der Toolchain kontrolliert
-    * Ergebnisse können eine Woche lang angefochten werden.
 * Aufgaben aus den Pool A, B, C, P werden im Praktikum vorgestellt. 
 * Jede Woche sollten 10-Punkte aus den Pools A, B und C (zusammen geholt werden). 
-* Nicht voll bepunktete Lösungen können zu der nächsten Woche verbessert werden.
+* Nicht voll bepunktete Lösungen können zur nächsten Woche verbessert werden.
     * Feedback wird im Repo der Studies abgespeichert. 
 * Jede Woche können maximal 15-Punkte aus dem Pool A, B und C geholt werden (zusammen). 
 * Die Projekte sind für zwei Wochen geplant und geben jeweils 20-Punkte.
 
 * Nachdem die Themen in der Vorlesung behandelt wurden, wird Code-Stile, Logging, JUnit und Javadoc als Voraussetzung betrachtet und ggf. mit Punktabzug durchgesetzt.
-* Aufteilung: Pool A+B+C+P=50% Pool K=50%
+    *   Keine/nicht ausreichende Tests: -2P
+    *   Kein/nicht ausreichendes Logging: -1P
+    *   Kein/nicht ausreichendes Javadoc: -1P
+    *   Code-Style nicht/nur ungenügend beachtet: -1P
 
 Für die Konzeptaufgaben wird jeder Studierendengruppe ein privates Repository gegeben, welches die Vorgaben enthält.
 In diesem Repo lösen die Studierenden die Aufgaben. Sie haben keine schreibrechte auf dem master.
@@ -34,10 +41,13 @@ Für das Dungeon forken die Studis sich das desktop-repo. Die Dungeonaufgben wer
 # Noten
 
 * Praktischer Teil: Summe aller Punkte
-    * 100% = Anzahl der Wochen*10-Punkte - 10-Punkte 
-* Theoretischer Teil: 2x Zwischenprüfung als E-Assessment
+    *   220P Gesamt, 40P Puffer => “Krankheitsregelung”, 180P == 100%
+    *   4.0: ab 60% v. 180P (108P), alle 4% nächste Teilnote, 1.0: ab 96% v. 180P (172,8P)
+* Theoretischer Teil: 
+    *   Termin 1: 2x Zwischenprüfung a 45' als E-Assessment (einmal in VL-Zeit, einmal in Prüfungszeitraum)
+    *   Termin 2: 1x 90' E-Assessment
 
-PM: Praktikum 65%, Theorie 35%
+* Gesamtnote: Praktikum 60%, Theorie 40%
 
 
 
