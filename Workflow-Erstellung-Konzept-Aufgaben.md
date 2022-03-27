@@ -1,24 +1,34 @@
-### Repos
+## Repos
 
 1. Vorlesungs-Repo (public):  [PM-Lecture](https://github.com/PM-Dungeon/PM-Lecture)
 2. Vorgabe-Repo (public): [Assignment-Stubs](https://github.com/PM-Dungeon/Assignment-Stubs)
 3. Musterlösungs-Repo (private): [Homework-Solutions](https://github.com/PM-Dungeon/Homework-Solutions) (Konzept-Aufgaben) und [Dungeon-Solution](https://github.com/PM-Dungeon/Dungeon-Solution) (Dungeon-Aufgaben)
 
 
-### Idee
-Die Konzept-Blätter liegen unter `markdown/assignments/pool_k/sheetXX/`. Diese Blätter sind über die `data/schedule.yaml` mit festen Abgabefristen versehen. 
+## Idee
+Die Konzept-Blätter liegen in PM-Lecture unter `markdown/assignments/pool_k/sheetXX/`. Diese Blätter sind über die `data/schedule.yaml` mit festen Abgabefristen versehen. 
 
-Um bei der Zuordnung der konkreten Aufgaben zu den Blättern/Abgaben flexibler zu sein, wird unter `markdown/assignments/pool_k/` ein weiterer Unterordner `tasks/` angelegt. Dort werden die Aufgaben als Markdown-Schnipsel gesammelt.
+Um bei der Zuordnung der konkreten Aufgaben zu den Blättern/Abgaben flexibler zu sein, wird  in PM-Lecture unter `markdown/assignments/pool_k/` ein weiterer Unterordner `tasks/` angelegt. Dort werden die Aufgaben als Markdown-Schnipsel gesammelt und per Hugo-Referenz in den Konzept-Blättern und damit der Webseite eingebunden.
 
-### Workflow Tutoren
+Die Vorgaben werden in Assignment-Stubs gesammelt und für die Studis bereitgestellt.
 
-Die Tutoren haben für ihre Aufgaben in ihren Repos eine Aufgabenstellung (Markdown), eine Vorgabe und eine Musterlösung erstellt.
+Die Lösungen werden in Homework-Solutions gesammelt und für die Tutoren bereitgestellt.
 
-Für die Übertragung der Aufgabe in das Lecture-Repo erstellt jeder Tutor einen Branch vom `master` aus plus einen Pull-Request in den `master` direkt hier im Lecture-Repo. **Konvention**: Wenn das bearbeitete Ticket "Konzeptaufgabe: JUnit Basics" heisst, dann heisst der neue Branch "`junit_basics`" und entsprechend der PR "Add: Konzeptaufgabe JUnit Basics". (Leerzeichen werden durch einen Unterstrich ersetzt, Kommas und der Text "Konzeptaufgabe: " weggelassen und alle Zeichen auf Kleinschreibung umgestellt.)
+
+## Workflow Tutoren
+
+### Markdown-Schnipsel für die Konzept-Aufgaben
+
+Die Tutoren haben für ihre Aufgaben in ihren eigenen Repos eine Aufgabenstellung (Markdown), eine Vorgabe und eine Musterlösung erstellt und abgestimmt.
+
+Für die Übertragung der Aufgabe in das Lecture-Repo erstellt jeder Tutor einen Branch in PM-Lecture (ausgehend vom aktuellen `master`) plus einen Pull-Request (vom neuen Feature-Branch zurück in den `master` im Lecture-Repo).
+
+**Konvention**: Wenn das bearbeitete Ticket "Konzeptaufgabe: JUnit Basics" heisst, dann heisst der neue Branch "`junit_basics`" und entsprechend der PR "Add: Konzeptaufgabe JUnit Basics". (Leerzeichen werden durch einen Unterstrich ersetzt, Kommas und der Text "Konzeptaufgabe: " weggelassen und alle Zeichen auf Kleinschreibung umgestellt.)
 
 In diesem PR stellen die Tutoren ihre Aufgabe als Markdowndatei im Ordner `markdown/assignments/pool_k/tasks/` zum Mergen bereit. Die Namenskonvention ist dabei wieder "`junit_basics.md`", wenn das bearbeitete Ticket "Konzeptaufgabe: JUnit Basics" ist. 
 
-Der PR wird von den Erstellern zum Review und zum weiteren Bearbeiten(!) an @cagix und @AMatutat zugewiesen.
+Der PR wird von den Erstellern zum Review und zum weiteren Bearbeiten(!) an @cagix und @AMatutat zugewiesen. In PM-Lecture werden die PR durch @cagix gemergt.
+
 
 ### Aufbau der Markdown-Textschnipsel
 
@@ -33,7 +43,30 @@ Text Text Text Code ...
 
 Also ein Header Stufe 3, eine Leerzeile, der Aufgabentext (bei 80 oder 90 Zeichen umgebrochen) und ein Zeilenumbruch am Dateiende.
 
-### Workflow Core-Team
+
+### Vorgaben für die Konzept-Aufgaben
+
+Für die Übertragung der Vorgaben für die Studis in Assignment-Stubs erstellt jeder Tutor einen Branch in Assignment-Stubs (ausgehend vom aktuellen `master`) plus einen Pull-Request (vom neuen Feature-Branch zurück in den `master` in Assignment-Stubs).
+
+**Konvention**: Wenn das bearbeitete Ticket "Konzeptaufgabe: JUnit Basics" heisst, dann heisst der neue Branch "`junit_basics`" und entsprechend der PR "Add: Konzeptaufgabe JUnit Basics". (Leerzeichen werden durch einen Unterstrich ersetzt, Kommas und der Text "Konzeptaufgabe: " weggelassen und alle Zeichen auf Kleinschreibung umgestellt.)
+
+In diesem PR stellen die Tutoren ihre Vorgaben (Java-Sourcecode, JUnit-Tests, evtl. weitere Artefakte) in einem neuen Ordner (Top-Level) zum Mergen bereit. Die Namenskonvention ist dabei wieder "`junit_basics/`", wenn das bearbeitete Ticket "Konzeptaufgabe: JUnit Basics" ist. 
+
+Der PR wird von den Erstellern zum Review und zum weiteren Bearbeiten(!) an @cagix und @AMatutat zugewiesen. In Assignment-Stubs werden die PR durch @AMatutat gemergt.
+
+
+### Musterlösung für die Konzept-Aufgaben
+
+Für die Übertragung der Musterlösung für die Tutoren in Homework-Solutions oder Dungeon-Solution erstellt jeder Tutor einen Branch in Homework-Solutions oder Dungeon-Solution (ausgehend vom aktuellen `master`) plus einen Pull-Request (vom neuen Feature-Branch zurück in den `master`).
+
+**Konvention**: Wenn das bearbeitete Ticket "Konzeptaufgabe: JUnit Basics" heisst, dann heisst der neue Branch "`junit_basics`" und entsprechend der PR "Add: Konzeptaufgabe JUnit Basics". (Leerzeichen werden durch einen Unterstrich ersetzt, Kommas und der Text "Konzeptaufgabe: " weggelassen und alle Zeichen auf Kleinschreibung umgestellt.)
+
+In diesem PR stellen die Tutoren ihre Lösung für die Konzept-Aufgaben (Java-Sourcecode, JUnit-Tests, Gradle-Skript, evtl. weitere Artefakte) in einem neuen Ordner (Top-Level) zum Mergen bereit. Die Namenskonvention ist dabei wieder "`junit_basics/`", wenn das bearbeitete Ticket "Konzeptaufgabe: JUnit Basics" ist. In Dungeon-Solution wird dagegen in einer Ordner-Struktur analog zum Desktop-Repo gearbeitet (d.h. `code/desktop/...`) und passende Packages genutzt.
+
+Der PR wird von den Erstellern zum Review und zum weiteren Bearbeiten(!) an @cagix und @AMatutat zugewiesen. In Homework-Solutions und Dungeon-Solution werden die PR durch @AMatutat oder @Tobias321 gemergt.
+
+
+## Workflow Core-Team
 
 Das Core-Team kann die Aufgabenschnipsel in den Konzeptaufgaben so einbinden:
 
