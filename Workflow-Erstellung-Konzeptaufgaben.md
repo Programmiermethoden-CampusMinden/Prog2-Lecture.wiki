@@ -14,8 +14,13 @@ Die Vorgaben werden in Assignment-Stubs gesammelt und für die Studis bereitgest
 
 Die Lösungen werden in Homework-Solutions gesammelt und für die Tutoren bereitgestellt.
 
+Es ist darauf zu achten, dass die verschiedenen Repos manuell synchron gehalten werden müssen:
+- Aufgaben in Homework-Solutions mit PM-Lecture synchron halten
+- Vorgaben in Homework-Solutions mit Assignment-Stubs synchron halten 
+- Unterordner `aufgabe/vorgabe/` und `aufgabe/loesung/` in Homework-Solutions synchron halten
 
-## Workflow Tutoren
+
+## Workflow Tutoren (Erstellung der Aufgaben)
 
 Die Tutoren haben für ihre Aufgaben in ihren eigenen Repos eine Aufgabenstellung (Markdown), eine Vorgabe und eine Musterlösung erstellt und abgestimmt.
 
@@ -102,3 +107,8 @@ hidden: true
 Damit werden entsprechende Links auf die Schnipsel erstellt. 
 
 **Anmerkung**: Eigentlich war geplant, die Einbindung als echtes Include mittels des `include`- Shortcodes zu machen: `{{% include "assignments/pool_k/tasks/fluppie.md" "false" %}}`. Da Pandoc aber mit der (für sämtliche anderen Markdowndateien wichtigen) Option `--self-contained` aufgerufen wird, schreibt es einen (leeren) YAML-Header in die Schnipsel. Da diese dann direkt in die Aufgaben-Seite kopiert werden, sorgt dies für zwei horizontale Striche. Man müsste das Makefile so ergänzen, dass die Aufgabenschnipsel nicht mit Pandoc bearbeitet werden, was durch die Komplexität des Makefiles aber etwas Zeit braucht.
+
+
+## Workflow Extern (Studis)
+
+Die Studis erstellen Issues im Vorgabe- oder Lecture-Repo. Dort wird der Fix erstellt (Vorgaben, Aufgabenstellung) und anschließend ins Musterlösungsrepo kopiert.
