@@ -24,11 +24,15 @@ Es ist darauf zu achten, dass die verschiedenen Repos manuell synchron gehalten 
 
 Die Tutoren haben für ihre Aufgaben in ihren eigenen Repos eine Aufgabenstellung (Markdown), eine Vorgabe und eine Musterlösung erstellt und abgestimmt.
 
+Die Markdown-Schnipsel (Aufgaben) gehen per Pull-Request in das Lecture-Repo (1), die Vorgaben (Code) gehen per Pull-Request in das Vorgabe-Repo (2) und die Lösungen plus Aufgabe und Vorgaben per Pull-Request in das Musterlösungs-Repo (3).
+
+### Namenskonventionen 
+
+Wenn das bearbeitete Ticket "Konzeptaufgabe: JUnit Basics" heisst, dann heisst der neue Branch "`konzept_junit_basics`" und entsprechend der PR "Add: Konzeptaufgabe JUnit Basics". (Leerzeichen werden durch einen Unterstrich ersetzt, Kommas und der Text "Konzeptaufgabe: " weggelassen und alle Zeichen auf Kleinschreibung umgestellt.)
+
 ### Markdown-Schnipsel für die Konzept-Aufgaben
 
 Für die Übertragung der Aufgabe in das Lecture-Repo erstellt jeder Tutor einen Branch in PM-Lecture (ausgehend vom aktuellen `master`) plus einen Pull-Request (vom neuen Feature-Branch zurück in den `master` im Lecture-Repo).
-
-**Konvention**: Wenn das bearbeitete Ticket "Konzeptaufgabe: JUnit Basics" heisst, dann heisst der neue Branch "`junit_basics`" und entsprechend der PR "Add: Konzeptaufgabe JUnit Basics". (Leerzeichen werden durch einen Unterstrich ersetzt, Kommas und der Text "Konzeptaufgabe: " weggelassen und alle Zeichen auf Kleinschreibung umgestellt.)
 
 In diesem PR stellen die Tutoren ihre Aufgabe als Markdowndatei im Ordner `markdown/assignments/pool_k/tasks/` zum Mergen bereit. Die Namenskonvention ist dabei wieder "`junit_basics.md`", wenn das bearbeitete Ticket "Konzeptaufgabe: JUnit Basics" ist. 
 
@@ -53,8 +57,6 @@ Also ein Header Stufe 3, eine Leerzeile, der Aufgabentext (bei 80 oder 90 Zeiche
 
 Für die Übertragung der Vorgaben für die Studis in Assignment-Stubs erstellt jeder Tutor einen Branch in Assignment-Stubs (ausgehend vom aktuellen `master`) plus einen Pull-Request (vom neuen Feature-Branch zurück in den `master` in Assignment-Stubs).
 
-**Konvention**: Wenn das bearbeitete Ticket "Konzeptaufgabe: JUnit Basics" heisst, dann heisst der neue Branch "`junit_basics`" und entsprechend der PR "Add: Konzeptaufgabe JUnit Basics". (Leerzeichen werden durch einen Unterstrich ersetzt, Kommas und der Text "Konzeptaufgabe: " weggelassen und alle Zeichen auf Kleinschreibung umgestellt.)
-
 In diesem PR stellen die Tutoren ihre Vorgaben (Java-Sourcecode, JUnit-Tests, evtl. weitere Artefakte) in einem neuen Ordner (Top-Level) zum Mergen bereit. Die Namenskonvention ist dabei wieder "`junit_basics/`", wenn das bearbeitete Ticket "Konzeptaufgabe: JUnit Basics" ist. 
 
 Der PR wird von den Erstellern zum Review und zum weiteren Bearbeiten(!) an @cagix und @AMatutat zugewiesen. In Assignment-Stubs werden die PR durch @AMatutat gemergt.
@@ -63,8 +65,6 @@ Der PR wird von den Erstellern zum Review und zum weiteren Bearbeiten(!) an @cag
 ### Musterlösung für die Konzept-Aufgaben
 
 Für die Übertragung der Musterlösung für die Tutoren in Homework-Solutions oder Dungeon-Solution erstellt jeder Tutor einen Branch in Homework-Solutions oder Dungeon-Solutions (ausgehend vom aktuellen `master`) plus einen Pull-Request (vom neuen Feature-Branch zurück in den `master`).
-
-**Konvention**: Wenn das bearbeitete Ticket "Konzeptaufgabe: JUnit Basics" heisst, dann heisst der neue Branch "`junit_basics`" und entsprechend der PR "Add: Konzeptaufgabe JUnit Basics". (Leerzeichen werden durch einen Unterstrich ersetzt, Kommas und der Text "Konzeptaufgabe: " weggelassen und alle Zeichen auf Kleinschreibung umgestellt.)
 
 In diesem PR stellen die Tutoren ihre Lösung plus die Aufgabe und Vorgaben für die Konzept-Aufgaben in einem neuen Ordner (Top-Level) `aufgabe/` zum Mergen bereit. Die Namenskonvention für den Ordner `aufgabe/` ist dabei wieder "`junit_basics/`", wenn das bearbeitete Ticket "Konzeptaufgabe: JUnit Basics" ist. In diesem Ordner gibt es eine weitere Struktur: `aufgabe/aufgabe.md`, `aufgabe/vorgabe/`, `aufgabe/loesung/`, d.h. bezogen auf das Beispiel wäre dies `junit_basics/junit_basics.md`, `junit_basics/vorgabe/`, `junit_basics/loesung/`.
 
