@@ -28,7 +28,7 @@ Die Markdown-Schnipsel (Aufgaben) gehen per Pull-Request in das Lecture-Repo (1)
 
 ### Namenskonventionen 
 
-Wenn das bearbeitete Ticket "Konzeptaufgabe: JUnit Basics" heisst, dann heisst der neue Branch "`konzept_junit_basics`" und entsprechend der PR "Add: Konzeptaufgabe JUnit Basics". (Leerzeichen werden durch einen Unterstrich ersetzt, Kommas und der Text "Konzeptaufgabe: " weggelassen und alle Zeichen auf Kleinschreibung umgestellt.)
+Wenn das bearbeitete Ticket "Konzeptaufgabe: JUnit Basics" heisst, dann heisst der **neue Branch "`konzept_junit_basics`"** und entsprechend der **PR "Add: Konzeptaufgabe JUnit Basics"**. (Branch-Name: Leerzeichen werden durch einen Unterstrich ersetzt, Kommas und der Text "Konzeptaufgabe: " weggelassen und alle Zeichen auf Kleinschreibung umgestellt.)
 
 ### Markdown-Schnipsel für die Konzept-Aufgaben
 
@@ -36,7 +36,7 @@ Für die Übertragung der Aufgabe in das Lecture-Repo erstellt jeder Tutor einen
 
 In diesem PR stellen die Tutoren ihre Aufgabe als Markdowndatei im Ordner `markdown/assignments/pool_k/tasks/` zum Mergen bereit. Die Namenskonvention ist dabei wieder "`junit_basics.md`", wenn das bearbeitete Ticket "Konzeptaufgabe: JUnit Basics" ist. 
 
-Der PR wird von den Erstellern zum Review und zum weiteren Bearbeiten(!) an @cagix und @AMatutat zugewiesen. In PM-Lecture werden die PR durch @cagix gemergt.
+Der PR wird von den Erstellern zum Review an @cagix und @AMatutat und zum weiteren Bearbeiten(!) an @cagix zugewiesen. In PM-Lecture werden die PR durch @cagix gemergt.
 
 
 ### Aufbau der Markdown-Textschnipsel
@@ -44,11 +44,14 @@ Der PR wird von den Erstellern zum Review und zum weiteren Bearbeiten(!) an @cag
 Die Aufgabenschnipsel haben folgenden Aufbau:
 
 ```markdown
-Text Text Text Code ...
+Text Text Text 
+
+Code ...
 
 ```
 
-Also direkt der Aufgabentext (bei 80 bis 90 Zeichen umgebrochen) und ein Zeilenumbruch am Dateiende.
+Also **direkt der Aufgabentext** (bei **80 bis 90 Zeichen umgebrochen**) und ein Zeilenumbruch am Dateiende.
+
 Wenn Überschriften im Text zur Gliederung verwendet werden, bitte Stufe 3 `###` und größer verwenden.
 Durch die Einbindung wird direkt über den Text eine Überschrift Stufe 2 `##` mit der Beschreibung
 und den Punkten gesetzt.
