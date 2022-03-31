@@ -44,13 +44,14 @@ Der PR wird von den Erstellern zum Review und zum weiteren Bearbeiten(!) an @cag
 Die Aufgabenschnipsel haben folgenden Aufbau:
 
 ```markdown
-### Titel (aber ohne "Aufgabe" o.ä.)
-
 Text Text Text Code ...
 
 ```
 
-Also ein Header Stufe 3, eine Leerzeile, der Aufgabentext (bei 80 oder 90 Zeichen umgebrochen) und ein Zeilenumbruch am Dateiende.
+Also direkt der Aufgabentext (bei 80 bis 90 Zeichen umgebrochen) und ein Zeilenumbruch am Dateiende.
+Wenn Überschriften im Text zur Gliederung verwendet werden, bitte Stufe 3 `###` und größer verwenden.
+Durch die Einbindung wird direkt über den Text eine Überschrift Stufe 2 `##` mit der Beschreibung
+und den Punkten gesetzt.
 
 
 ### Vorgaben für die Konzept-Aufgaben
