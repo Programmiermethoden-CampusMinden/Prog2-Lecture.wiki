@@ -34,9 +34,9 @@ Wenn das bearbeitete Ticket "Konzeptaufgabe: JUnit Basics" heisst, dann heisst d
 
 Für die Übertragung der Aufgabe in das Lecture-Repo erstellt jeder Tutor einen Branch in PM-Lecture (ausgehend vom aktuellen `master`) plus einen Pull-Request (vom neuen Feature-Branch zurück in den `master` im Lecture-Repo).
 
-In diesem PR stellen die Tutoren ihre Aufgabe als Markdowndatei im Ordner `markdown/assignments/pool_k/tasks/` zum Mergen bereit. Die Namenskonvention ist dabei wieder "`junit_basics.md`", wenn das bearbeitete Ticket "Konzeptaufgabe: JUnit Basics" ist. 
+In diesem PR stellen die Tutoren ihre Aufgabe als Markdowndatei im Ordner `markdown/assignments/pool_k/tasks/` zum Mergen bereit. Die **Namenskonvention** ist dabei wieder **"`junit_basics.md`"**, wenn das bearbeitete Ticket "Konzeptaufgabe: JUnit Basics" ist. 
 
-Der PR wird von den Erstellern zum Review an @cagix und @AMatutat und zum weiteren Bearbeiten(!) an @cagix zugewiesen. In PM-Lecture werden die PR durch @cagix gemergt.
+Der PR wird von den Erstellern zum **Review an @cagix und @AMatutat** und zum weiteren **Bearbeiten(!) an @cagix** zugewiesen. In PM-Lecture werden die PR durch @cagix gemergt.
 
 
 ### Aufbau der Markdown-Textschnipsel
@@ -63,7 +63,7 @@ Für die Übertragung der Vorgaben für die Studis in Assignment-Stubs erstellt 
 
 In diesem PR stellen die Tutoren ihre Vorgaben (Java-Sourcecode, JUnit-Tests, evtl. weitere Artefakte) in einem neuen Ordner (Top-Level) zum Mergen bereit. Die Namenskonvention ist dabei wieder "`junit_basics/`", wenn das bearbeitete Ticket "Konzeptaufgabe: JUnit Basics" ist. 
 
-Der PR wird von den Erstellern zum Review und zum weiteren Bearbeiten(!) an @cagix und @AMatutat zugewiesen. In Assignment-Stubs werden die PR durch @AMatutat gemergt.
+Der PR wird von den Erstellern zum **Review an @cagix und @AMatutat** und zum weiteren **Bearbeiten(!) an @AMatutat** zugewiesen. In Assignment-Stubs werden die PR durch @AMatutat gemergt.
 
 
 ### Musterlösung für die Konzept-Aufgaben
@@ -74,7 +74,7 @@ In diesem PR stellen die Tutoren ihre Lösung plus die Aufgabe und Vorgaben für
 
 In Dungeon-Solutions wird dagegen in einer Ordner-Struktur analog zum Desktop-Repo gearbeitet (d.h. `code/desktop/...`) und passende Packages genutzt.
 
-Der PR wird von den Erstellern zum Review und zum weiteren Bearbeiten(!) an @cagix und @AMatutat zugewiesen. In Homework-Solutions und Dungeon-Solutions werden die PR durch @AMatutat oder @Tobias321 gemergt.
+Der PR wird von den Erstellern zum **Review an @cagix und @AMatutat** und zum weiteren **Bearbeiten(!) an @AMatutat** zugewiesen. In Homework-Solutions und Dungeon-Solutions werden die PR durch @AMatutat oder @Tobias321 gemergt.
 
 **Hinweis**: Auch wenn es gegen das Single-Source-of-Information-Prinzip verstößt, sollen für die Lösung alle Artefakte gemeinsam eingecheckt werden (Aufgabe, Vorgabe, Lösung)! Dadurch hat man für eine Aufgabe alles an einer Stelle und entsprechend mehr/leichteren Überblick. Nachteilig ist, dass man manuell die Vorgabe- und Lecture-Repos synchron halten muss.
 
