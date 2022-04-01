@@ -28,7 +28,10 @@ Die Markdown-Schnipsel (Aufgaben) gehen per Pull-Request in das Lecture-Repo (1)
 
 ### Namenskonventionen 
 
-Wenn das bearbeitete Ticket "Konzeptaufgabe: JUnit Basics" heisst, dann heisst der **neue Branch "`konzept_junit_basics`"** und entsprechend der **PR "Add: Konzeptaufgabe JUnit Basics"**. (Branch-Name: Leerzeichen werden durch einen Unterstrich ersetzt, Kommas und der Text "Konzeptaufgabe: " weggelassen und alle Zeichen auf Kleinschreibung umgestellt.)
+Wenn das bearbeitete Ticket "Konzeptaufgabe: JUnit Basics" heisst, dann heisst 
+-   der **neue Branch "`konzept_junit_basics`"**, und entsprechend 
+-   der **PR "Add: Konzeptaufgabe JUnit Basics"**. 
+(Branch-Name: Leerzeichen werden durch einen Unterstrich ersetzt, Kommas und der Text "Konzeptaufgabe: " weggelassen und alle Zeichen auf Kleinschreibung umgestellt.)
 
 ### Markdown-Schnipsel für die Konzept-Aufgaben
 
@@ -70,7 +73,9 @@ Der PR wird von den Erstellern zum **Review an @cagix und @AMatutat** und zum we
 
 Für die Übertragung der Musterlösung für die Tutoren in Homework-Solutions oder Dungeon-Solution erstellt jeder Tutor einen Branch in Homework-Solutions oder Dungeon-Solutions (ausgehend vom aktuellen `master`) plus einen Pull-Request (vom neuen Feature-Branch zurück in den `master`).
 
-In diesem PR stellen die Tutoren ihre Lösung plus die Aufgabe und Vorgaben für die Konzept-Aufgaben in einem neuen Ordner (Top-Level) `aufgabe/` zum Mergen bereit. Die Namenskonvention für den Ordner `aufgabe/` ist dabei wieder "`junit_basics/`", wenn das bearbeitete Ticket "Konzeptaufgabe: JUnit Basics" ist. In diesem Ordner gibt es eine weitere Struktur: `aufgabe/aufgabe.md`, `aufgabe/vorgabe/`, `aufgabe/loesung/`, d.h. bezogen auf das Beispiel wäre dies `junit_basics/junit_basics.md`, `junit_basics/vorgabe/`, `junit_basics/loesung/`.
+In diesem PR stellen die Tutoren ihre Lösung plus die Aufgabe und Vorgaben für die Konzept-Aufgaben in einem neuen Ordner (Top-Level) `aufgabe/` zum Mergen bereit. Die Namenskonvention für den Ordner `aufgabe/` ist dabei wieder "`junit_basics/`", wenn das bearbeitete Ticket "Konzeptaufgabe: JUnit Basics" ist. 
+
+In diesem Ordner gibt es eine weitere Struktur: `<aufgabe>/aufgabe.md`, `<aufgabe>/vorgabe/`, `<aufgabe>/loesung/`. Bezogen auf das Beispiel wäre dies `junit_basics/aufgabe.md`, `junit_basics/vorgabe/`, `junit_basics/loesung/`.
 
 In Dungeon-Solutions wird dagegen in einer Ordner-Struktur analog zum Desktop-Repo gearbeitet (d.h. `code/desktop/...`) und passende Packages genutzt.
 
