@@ -6,9 +6,9 @@
 
 
 ## Idee
-Die Konzept-Blätter liegen in PM-Lecture unter `markdown/assignments/pool_k/sheetXX/`. Diese Blätter sind über die `data/schedule.yaml` mit festen Abgabefristen versehen. 
+Die Konzept-Blätter liegen in PM-Lecture unter `markdown/assignments/pool_concept/sheetXX/`. Diese Blätter sind über die `data/schedule.yaml` mit festen Abgabefristen versehen. 
 
-Um bei der Zuordnung der konkreten Aufgaben zu den Blättern/Abgaben flexibler zu sein, wird  in PM-Lecture unter `markdown/assignments/pool_k/` ein weiterer Unterordner `tasks/` angelegt. Dort werden die Aufgaben als Markdown-Schnipsel gesammelt und per Hugo-Referenz in den Konzept-Blättern und damit der Webseite eingebunden.
+Um bei der Zuordnung der konkreten Aufgaben zu den Blättern/Abgaben flexibler zu sein, wird  in PM-Lecture unter `markdown/assignments/pool_concept/` ein weiterer Unterordner `tasks/` angelegt. Dort werden die Aufgaben als Markdown-Schnipsel gesammelt und per Hugo-Referenz in den Konzept-Blättern und damit der Webseite eingebunden.
 
 Die Vorgaben werden in Assignment-Stubs gesammelt und für die Studis bereitgestellt.
 
@@ -37,7 +37,7 @@ Wenn das bearbeitete Ticket "Konzeptaufgabe: JUnit Basics" heisst, dann heisst
 
 Für die Übertragung der Aufgabe in das Lecture-Repo erstellt jeder Tutor einen Branch in PM-Lecture (ausgehend vom aktuellen `master`) plus einen Pull-Request (vom neuen Feature-Branch zurück in den `master` im Lecture-Repo).
 
-In diesem PR stellen die Tutoren ihre Aufgabe als Markdowndatei im Ordner `markdown/assignments/pool_k/tasks/` zum Mergen bereit. Die **Namenskonvention** ist dabei wieder **"`junit_basics.md`"**, wenn das bearbeitete Ticket "Konzeptaufgabe: JUnit Basics" ist. 
+In diesem PR stellen die Tutoren ihre Aufgabe als Markdowndatei im Ordner `markdown/assignments/pool_concept/tasks/` zum Mergen bereit. Die **Namenskonvention** ist dabei wieder **"`junit_basics.md`"**, wenn das bearbeitete Ticket "Konzeptaufgabe: JUnit Basics" ist. 
 
 Der PR wird von den Erstellern zum **Review an @cagix und @AMatutat** und zum weiteren **Bearbeiten(!) an @cagix** zugewiesen. In PM-Lecture werden die PR durch @cagix gemergt.
 
@@ -102,20 +102,20 @@ hidden: true
 
 ## Aufgabe 1
 
-`[Wuppie]({{<ref "/assignments/pool_k/tasks/wuppie" >}})`{=markdown}
+`[Wuppie]({{<ref "/assignments/pool_concept/tasks/wuppie" >}})`{=markdown}
 
 ## Aufgabe 2
 
-`[Wuppie]({{<ref "/assignments/pool_k/tasks/wuppie" >}})`{=markdown}
+`[Wuppie]({{<ref "/assignments/pool_concept/tasks/wuppie" >}})`{=markdown}
 
 ## Aufgabe 3
 
-`[Wuppie]({{<ref "/assignments/pool_k/tasks/wuppie" >}})`{=markdown}
+`[Wuppie]({{<ref "/assignments/pool_concept/tasks/wuppie" >}})`{=markdown}
 ```
 
 Damit werden entsprechende Links auf die Schnipsel erstellt. 
 
-**Anmerkung**: Eigentlich war geplant, die Einbindung als echtes Include mittels des `include`- Shortcodes zu machen: `{{% include "assignments/pool_k/tasks/fluppie.md" "false" %}}`. Da Pandoc aber mit der (für sämtliche anderen Markdowndateien wichtigen) Option `--self-contained` aufgerufen wird, schreibt es einen (leeren) YAML-Header in die Schnipsel. Da diese dann direkt in die Aufgaben-Seite kopiert werden, sorgt dies für zwei horizontale Striche. Man müsste das Makefile so ergänzen, dass die Aufgabenschnipsel nicht mit Pandoc bearbeitet werden, was durch die Komplexität des Makefiles aber etwas Zeit braucht.
+**Anmerkung**: Eigentlich war geplant, die Einbindung als echtes Include mittels des `include`- Shortcodes zu machen: `{{% include "assignments/pool_concept/tasks/fluppie.md" "false" %}}`. Da Pandoc aber mit der (für sämtliche anderen Markdowndateien wichtigen) Option `--self-contained` aufgerufen wird, schreibt es einen (leeren) YAML-Header in die Schnipsel. Da diese dann direkt in die Aufgaben-Seite kopiert werden, sorgt dies für zwei horizontale Striche. Man müsste das Makefile so ergänzen, dass die Aufgabenschnipsel nicht mit Pandoc bearbeitet werden, was durch die Komplexität des Makefiles aber etwas Zeit braucht.
 
 
 ## Workflow Extern (Studis)
