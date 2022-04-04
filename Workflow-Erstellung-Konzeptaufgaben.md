@@ -66,6 +66,8 @@ Für die Übertragung der Vorgaben für die Studis in Assignment-Stubs erstellt 
 
 In diesem PR stellen die Tutoren ihre Vorgaben (Java-Sourcecode, JUnit-Tests, evtl. weitere Artefakte) in einem neuen Ordner (Top-Level) zum Mergen bereit. Die Namenskonvention ist dabei wieder "`junit_basics/`", wenn das bearbeitete Ticket "Konzeptaufgabe: JUnit Basics" ist. 
 
+Wir nutzen nicht die Standard-Maven-/-Gradle-Ordnerstruktur, sondern vereinfacht **`<aufgabe>/src/` für die Java-Sourcen** und **`<aufgabe>/test/` für die JUnit-Testfälle**.
+
 Der PR wird von den Erstellern zum **Review an @cagix und @AMatutat** und zum weiteren **Bearbeiten(!) an @AMatutat** zugewiesen. In Assignment-Stubs werden die PR durch @AMatutat gemergt.
 
 
