@@ -24,15 +24,21 @@ Es ist darauf zu achten, dass die verschiedenen Repos manuell synchron gehalten 
 
 Die Tutoren erstellen für die Aufgaben im **Musterlösungs-Repo** eine Aufgabenstellung (Markdown), eine Vorgabe und eine Musterlösung und stimmen diese Artefakte im Musterlösungs-Repo über einen Pull-Request mit @cagix und @AMatutat ab.
 
+Wenn das bearbeitete Ticket "Konzeptaufgabe: JUnit Basics" heisst, dann heisst 
+-   der **neue Branch "`konzept_junit_basics`"**, und entsprechend 
+-   der **PR "Add: Konzeptaufgabe JUnit Basics"**. 
+(Branch-Name: Leerzeichen werden durch einen Unterstrich ersetzt, Kommas und der Text "Konzeptaufgabe: " weggelassen und alle Zeichen auf Kleinschreibung umgestellt.)
+
+
 Ordnerstruktur:
 ```
 aufgabe/
 |-- aufgabe.md
 |-- vorgabe/
-|   |-- src/
+|   `-- src/
 |       `-- fluppie.java
 `-- loesung
-    |-- src
+    `-- src
         |-- wuppie.java
         `-- fluppie.java
 ```
@@ -48,13 +54,6 @@ Nach dem Merge des PR im Musterlösungs-Repo verteilen die jeweiligen Ersteller
 **Hinweis**: Auch wenn es gegen das Single-Source-of-Information-Prinzip verstößt, sollen für die Lösung alle Artefakte gemeinsam eingecheckt werden (Aufgabe, Vorgabe, Lösung)! Dadurch hat man für eine Aufgabe alles an einer Stelle und entsprechend mehr/leichteren Überblick. Nachteilig ist, dass man manuell die Vorgabe- und Lecture-Repos synchron halten muss.
 
 Bitte darauf achten, dass sich jeder das entsprechende Ticket im Lecture-Repo zuweist und dass die PRs im Musterlösungs-Repo, im Vorgabe-Repo und im Lecture-Repo mit diesem Ticket verlinkt werden: für die "`fixes #123`" in den PRs muss man bei Repo-übergreifenden Sachen am besten die URL des Tickets aus der Browserzeile kopieren und statt "`#123`" einsetzen.
-
-### Namenskonventionen 
-
-Wenn das bearbeitete Ticket "Konzeptaufgabe: JUnit Basics" heisst, dann heisst 
--   der **neue Branch "`konzept_junit_basics`"**, und entsprechend 
--   der **PR "Add: Konzeptaufgabe JUnit Basics"**. 
-(Branch-Name: Leerzeichen werden durch einen Unterstrich ersetzt, Kommas und der Text "Konzeptaufgabe: " weggelassen und alle Zeichen auf Kleinschreibung umgestellt.)
 
 
 ### Aufbau der Markdown-Textschnipsel
