@@ -22,7 +22,7 @@ Es ist darauf zu achten, dass die verschiedenen Repos manuell synchron gehalten 
 
 ## Workflow Tutoren (Erstellung der Aufgaben)
 
-Die Tutoren erstellen für die Aufgaben im **Musterlösungs-Repo** eine Aufgabenstellung (Markdown), eine Vorgabe und eine Musterlösung und stimmen diese Artefakte im Musterlösungs-Repo über einen Pull-Request ab.
+Die Tutoren erstellen für die Aufgaben im **Musterlösungs-Repo** eine Aufgabenstellung (Markdown), eine Vorgabe und eine Musterlösung und stimmen diese Artefakte im Musterlösungs-Repo über einen Pull-Request mit @cagix und @AMatutat ab.
 
 Ordnerstruktur:
 ```
