@@ -22,7 +22,7 @@ Es ist darauf zu achten, dass die verschiedenen Repos manuell synchron gehalten 
 
 ## Workflow Tutoren (Erstellung der Aufgaben)
 
-Die Tutoren erstellen für die Aufgaben im **Musterlösungs-Repo** eine Aufgabenstellung (Markdown), eine Vorgabe und eine Musterlösung und stimmen diese Artefakte im Musterlösungs-Repo über einen Pull-Request mit @cagix und @AMatutat ab.
+Die Aufgabe plus Vorgabe plus Musterlösung wird in https://github.com/PM-Dungeon/Homework-Solutions (private) in Themenbranches erstellt und durch @cagix und @AMatutat gereviewt. Nach dem Merge (durch @AMatutat) wird die Aufgabe per PR ins Lecture-Repo übertragen (assign+review @cagix) und die Vorgaben analog per PR ins Vorgabe-Repo (assign+review @AMatutat). Dort dann jeweils noch ein kurzes Review zum Abgleich (Vollständigkeit, Korrektheit), aber keine Entwicklung mehr.
 
 Wenn das bearbeitete Ticket "Konzeptaufgabe: JUnit Basics" heisst, dann heisst 
 -   der **neue Branch "`konzept_junit_basics`"**, und entsprechend 
