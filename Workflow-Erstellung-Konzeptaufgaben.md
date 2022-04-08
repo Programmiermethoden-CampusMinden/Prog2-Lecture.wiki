@@ -22,11 +22,32 @@ Es ist darauf zu achten, dass die verschiedenen Repos manuell synchron gehalten 
 
 ## Workflow Tutoren (Erstellung der Aufgaben)
 
-Die Tutoren erstellen für die Aufgaben im Musterlösungs-Repo eine Aufgabenstellung (Markdown), eine Vorgabe und eine Musterlösung und stimmen diese Artefakte im Musterlösungs-Repo über einen Pull-Request ab.
+Die Tutoren erstellen für die Aufgaben im **Musterlösungs-Repo** eine Aufgabenstellung (Markdown), eine Vorgabe und eine Musterlösung und stimmen diese Artefakte im Musterlösungs-Repo über einen Pull-Request ab.
 
-Nach dem Merge des PR im Musterlösungs-Repo gehen die Markdown-Schnipsel (Aufgaben) per Pull-Request in das Lecture-Repo (1) und die Vorgaben (Code) per Pull-Request in das Vorgabe-Repo (2).
+Ordnerstruktur:
+```
+aufgabe/
+|-- aufgabe.md
+|-- vorgabe/
+|   |-- src/
+|       `-- fluppie.java
+`-- loesung
+    |-- src
+        |-- wuppie.java
+        `-- fluppie.java
+```
 
-Bitte darauf achten, dass sich jeder das entsprechende Ticket im Lecture-Repo zuweist und dass die PRs im Musterlösungs-Repo, im Vorgabe-Repo und im Lecture-Repo mit dem Ticket verlinkt werden. Für die "`fixes #123`" muss man bei Repo-übergreifenden Sachen am besten die URL des PR aus der Browserzeile kopieren und statt "`#123`" einsetzen.
+Die Namenskonvention für den Ordner `aufgabe/` ist dabei "`junit_basics/`", wenn das bearbeitete Ticket "Konzeptaufgabe: JUnit Basics" ist. In den Unterordnern `loesung` und `vorgabe` nutzen wir nicht die Standard-Maven-/-Gradle-Ordnerstruktur, sondern vereinfacht **`<aufgabe>/src/` für die Java-Sourcen** und **`<aufgabe>/test/` für die JUnit-Testfälle**. Es werden auch keine `.gitignore` oder Buildskripte eingecheckt (außer sie werden für das Erzeugen von Vorgabeteilen benötigt).
+
+Der PR wird von den Erstellern zum **Review an @cagix und @AMatutat** und zum weiteren **Bearbeiten(!) an @AMatutat** zugewiesen. In Homework-Solutions und Dungeon-Solutions werden die PR durch @AMatutat oder @Tobias321 gemergt.
+
+Nach dem Merge des PR im Musterlösungs-Repo verteilen die jeweiligen Ersteller 
+1. die Markdown-Schnipsel (Aufgaben) per Pull-Request in das Lecture-Repo (Zuweisung an @cagix) im Ordner `markdown/assignments/pool_concept/tasks/` als **"`junit_basics.md`"** (wenn das bearbeitete Ticket "Konzeptaufgabe: JUnit Basics" ist), und 
+2. die Vorgaben (Code: Inhalt des Ordner `vorgabe/`) per Pull-Request in das Vorgabe-Repo (Zuweisung an @AMatutat) im Ordner  **"`junit_basics/`"** (wenn das bearbeitete Ticket "Konzeptaufgabe: JUnit Basics" ist).
+
+**Hinweis**: Auch wenn es gegen das Single-Source-of-Information-Prinzip verstößt, sollen für die Lösung alle Artefakte gemeinsam eingecheckt werden (Aufgabe, Vorgabe, Lösung)! Dadurch hat man für eine Aufgabe alles an einer Stelle und entsprechend mehr/leichteren Überblick. Nachteilig ist, dass man manuell die Vorgabe- und Lecture-Repos synchron halten muss.
+
+Bitte darauf achten, dass sich jeder das entsprechende Ticket im Lecture-Repo zuweist und dass die PRs im Musterlösungs-Repo, im Vorgabe-Repo und im Lecture-Repo mit diesem Ticket verlinkt werden: für die "`fixes #123`" in den PRs muss man bei Repo-übergreifenden Sachen am besten die URL des Tickets aus der Browserzeile kopieren und statt "`#123`" einsetzen.
 
 ### Namenskonventionen 
 
@@ -34,14 +55,6 @@ Wenn das bearbeitete Ticket "Konzeptaufgabe: JUnit Basics" heisst, dann heisst
 -   der **neue Branch "`konzept_junit_basics`"**, und entsprechend 
 -   der **PR "Add: Konzeptaufgabe JUnit Basics"**. 
 (Branch-Name: Leerzeichen werden durch einen Unterstrich ersetzt, Kommas und der Text "Konzeptaufgabe: " weggelassen und alle Zeichen auf Kleinschreibung umgestellt.)
-
-### Markdown-Schnipsel für die Konzept-Aufgaben
-
-Für die Übertragung der Aufgabe in das Lecture-Repo erstellt jeder Tutor einen Branch in PM-Lecture (ausgehend vom aktuellen `master`) plus einen Pull-Request (vom neuen Feature-Branch zurück in den `master` im Lecture-Repo).
-
-In diesem PR stellen die Tutoren ihre Aufgabe als Markdowndatei im Ordner `markdown/assignments/pool_concept/tasks/` zum Mergen bereit. Die **Namenskonvention** ist dabei wieder **"`junit_basics.md`"**, wenn das bearbeitete Ticket "Konzeptaufgabe: JUnit Basics" ist. 
-
-Der PR wird von den Erstellern zum **Review an @cagix und @AMatutat** und zum weiteren **Bearbeiten(!) an @cagix** zugewiesen. In PM-Lecture werden die PR durch @cagix gemergt.
 
 
 ### Aufbau der Markdown-Textschnipsel
@@ -60,32 +73,6 @@ Also **direkt der Aufgabentext** (bei **80 bis 90 Zeichen umgebrochen**) und ein
 Wenn Überschriften im Text zur Gliederung verwendet werden, bitte Stufe 3 `###` und größer verwenden.
 Durch die Einbindung wird direkt über den Text eine Überschrift Stufe 2 `##` mit der Beschreibung
 und den Punkten gesetzt.
-
-
-### Vorgaben für die Konzept-Aufgaben
-
-Für die Übertragung der Vorgaben für die Studis in Assignment-Stubs erstellt jeder Tutor einen Branch in Assignment-Stubs (ausgehend vom aktuellen `master`) plus einen Pull-Request (vom neuen Feature-Branch zurück in den `master` in Assignment-Stubs).
-
-In diesem PR stellen die Tutoren ihre Vorgaben (Java-Sourcecode, JUnit-Tests, evtl. weitere Artefakte) in einem neuen Ordner (Top-Level) zum Mergen bereit. Die Namenskonvention ist dabei wieder "`junit_basics/`", wenn das bearbeitete Ticket "Konzeptaufgabe: JUnit Basics" ist. 
-
-Wir nutzen nicht die Standard-Maven-/-Gradle-Ordnerstruktur, sondern vereinfacht **`<aufgabe>/src/` für die Java-Sourcen** und **`<aufgabe>/test/` für die JUnit-Testfälle**.
-
-Der PR wird von den Erstellern zum **Review an @cagix und @AMatutat** und zum weiteren **Bearbeiten(!) an @AMatutat** zugewiesen. In Assignment-Stubs werden die PR durch @AMatutat gemergt.
-
-
-### Musterlösung für die Konzept-/Dungeon-Aufgaben
-
-Für die Erstellung der Musterlösung in Homework-Solutions oder Dungeon-Solution erstellt jeder Tutor einen Branch in Homework-Solutions oder Dungeon-Solutions (ausgehend vom aktuellen `master`) plus einen Pull-Request (vom neuen Feature-Branch zurück in den `master`).
-
-In diesem PR stellen die Tutoren ihre Lösung plus die Aufgabe und Vorgaben für die Konzept-Aufgaben in einem neuen Ordner (Top-Level) `aufgabe/` zum Mergen bereit. Die Namenskonvention für den Ordner `aufgabe/` ist dabei wieder "`junit_basics/`", wenn das bearbeitete Ticket "Konzeptaufgabe: JUnit Basics" ist. 
-
-In diesem Ordner gibt es eine weitere Struktur: `<aufgabe>/aufgabe.md`, `<aufgabe>/vorgabe/`, `<aufgabe>/loesung/`. Bezogen auf das Beispiel wäre dies `junit_basics/aufgabe.md`, `junit_basics/vorgabe/`, `junit_basics/loesung/`.
-
-In Dungeon-Solutions wird dagegen in einer Ordner-Struktur analog zum Desktop-Repo gearbeitet (d.h. `code/desktop/...`) und passende Packages genutzt.
-
-Der PR wird von den Erstellern zum **Review an @cagix und @AMatutat** und zum weiteren **Bearbeiten(!) an @AMatutat** zugewiesen. In Homework-Solutions und Dungeon-Solutions werden die PR durch @AMatutat oder @Tobias321 gemergt.
-
-**Hinweis**: Auch wenn es gegen das Single-Source-of-Information-Prinzip verstößt, sollen für die Lösung alle Artefakte gemeinsam eingecheckt werden (Aufgabe, Vorgabe, Lösung)! Dadurch hat man für eine Aufgabe alles an einer Stelle und entsprechend mehr/leichteren Überblick. Nachteilig ist, dass man manuell die Vorgabe- und Lecture-Repos synchron halten muss.
 
 
 ## Workflow Core-Team
