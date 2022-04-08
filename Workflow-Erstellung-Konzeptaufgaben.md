@@ -22,9 +22,11 @@ Es ist darauf zu achten, dass die verschiedenen Repos manuell synchron gehalten 
 
 ## Workflow Tutoren (Erstellung der Aufgaben)
 
-Die Tutoren haben für ihre Aufgaben in ihren eigenen Repos eine Aufgabenstellung (Markdown), eine Vorgabe und eine Musterlösung erstellt und abgestimmt.
+Die Tutoren erstellen für die Aufgaben im Musterlösungs-Repo eine Aufgabenstellung (Markdown), eine Vorgabe und eine Musterlösung und stimmen diese Artefakte im Musterlösungs-Repo über einen Pull-Request ab.
 
-Die Markdown-Schnipsel (Aufgaben) gehen per Pull-Request in das Lecture-Repo (1), die Vorgaben (Code) gehen per Pull-Request in das Vorgabe-Repo (2) und die Lösungen plus Aufgabe und Vorgaben per Pull-Request in das Musterlösungs-Repo (3).
+Nach dem Merge des PR im Musterlösungs-Repo gehen die Markdown-Schnipsel (Aufgaben) per Pull-Request in das Lecture-Repo (1) und die Vorgaben (Code) per Pull-Request in das Vorgabe-Repo (2).
+
+Bitte darauf achten, dass sich jeder das entsprechende Ticket im Lecture-Repo zuweist und dass die PRs im Musterlösungs-Repo, im Vorgabe-Repo und im Lecture-Repo mit dem Ticket verlinkt werden. Für die "`fixes #123`" muss man bei Repo-übergreifenden Sachen am besten die URL des PR aus der Browserzeile kopieren und statt "`#123`" einsetzen.
 
 ### Namenskonventionen 
 
@@ -71,9 +73,9 @@ Wir nutzen nicht die Standard-Maven-/-Gradle-Ordnerstruktur, sondern vereinfacht
 Der PR wird von den Erstellern zum **Review an @cagix und @AMatutat** und zum weiteren **Bearbeiten(!) an @AMatutat** zugewiesen. In Assignment-Stubs werden die PR durch @AMatutat gemergt.
 
 
-### Musterlösung für die Konzept-Aufgaben
+### Musterlösung für die Konzept-/Dungeon-Aufgaben
 
-Für die Übertragung der Musterlösung für die Tutoren in Homework-Solutions oder Dungeon-Solution erstellt jeder Tutor einen Branch in Homework-Solutions oder Dungeon-Solutions (ausgehend vom aktuellen `master`) plus einen Pull-Request (vom neuen Feature-Branch zurück in den `master`).
+Für die Erstellung der Musterlösung in Homework-Solutions oder Dungeon-Solution erstellt jeder Tutor einen Branch in Homework-Solutions oder Dungeon-Solutions (ausgehend vom aktuellen `master`) plus einen Pull-Request (vom neuen Feature-Branch zurück in den `master`).
 
 In diesem PR stellen die Tutoren ihre Lösung plus die Aufgabe und Vorgaben für die Konzept-Aufgaben in einem neuen Ordner (Top-Level) `aufgabe/` zum Mergen bereit. Die Namenskonvention für den Ordner `aufgabe/` ist dabei wieder "`junit_basics/`", wenn das bearbeitete Ticket "Konzeptaufgabe: JUnit Basics" ist. 
 
