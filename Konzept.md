@@ -36,7 +36,7 @@ Ihre Aufgaben geben sie dann als PR in den Master ab. Alle Änderungen nach der 
 Die Tutoren laufen dann am Ende nochmal über die Repos und Sammeln die Ergebnisse ein.
 Zu jeder Konzeptaufgabe gehört ein Projekttagebuch. Die genaue Form müssen wir noch diskutieren.
 
-Für das Dungeon forken die Studis sich das desktop-repo. Die Dungeonaufgben werden wie üblich im Praktikum vorgestellt.
+Für das Dungeon forken die Studis sich das [Dungeon-Starter](https://github.com/PM-Dungeon/dungeon-starter)-Repo. Die Dungeonaufgben werden wie üblich im Praktikum vorgestellt.
 
 # Noten
 
