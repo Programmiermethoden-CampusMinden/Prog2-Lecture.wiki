@@ -30,7 +30,7 @@
 - Nacharbeiten im Dungeon: Abzug besser/einfacher/einheitlicher dokumentieren => Template?
 - Dungeon ist so "ausgeplätschert", kein richtiger Abschluss
 - Gruppenarbeit war teilweise problematisch (vermutlich zum ersten Mal Teamarbeit gefragt: erstes Semester nur Einzelabgaben?)
-
+- Vorteil der Zwischenprüfungen fällt weg, wenn eines der E-Assessments in Prüfungszeit liegt
 
 
 # Was war gut
@@ -61,4 +61,6 @@
 - Klammer ums Janze: Abschlussveranstaltung, Event, freiwillig vs. Pflicht, im Semester vs. nach den Klausuren, Fachschaft/Grillen
 - Gruppenarbeit: Softskill-Workshop?
 - E-Assessment als Probe mit "echten" Aufgaben?
-
+- Quizzes sollten komplexer werden und näher an den E-Assessment-Aufgaben liegen
+- Begründungen stärker einfordern
+- 2x E-Assessment in VL-Zeit oder 1x längere Prüfung in Prüfungszeitraum (wahlweise) anbieten oder **2 aus 3** (2 im Semester, eines in Prüfungsphase) ...
