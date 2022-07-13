@@ -63,4 +63,7 @@
 - E-Assessment als Probe mit "echten" Aufgaben?
 - Quizzes sollten komplexer werden und näher an den E-Assessment-Aufgaben liegen
 - Begründungen stärker einfordern
-- 2x E-Assessment in VL-Zeit oder 1x längere Prüfung in Prüfungszeitraum (wahlweise) anbieten oder **2 aus 3** (2 im Semester, eines in Prüfungsphase) ...
+- 2x E-Assessment in VL-Zeit oder 1x längere Prüfung in Prüfungszeitraum (wahlweise) anbieten
+  - **2 aus 3** (2 im Semester, eines in Prüfungsphase) ...
+  - Zeitpunkt für E-Assessment freilassen? => im Praktikumsslot vor Ort nutzen (Aufsicht, SEB)
+
