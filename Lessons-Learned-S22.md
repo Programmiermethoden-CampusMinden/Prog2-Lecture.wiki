@@ -28,6 +28,8 @@
 - 3x freie Aufgabe war zu wenig (für einige)
 - Freie Aufgaben schwierig zu bewerten: Umfang/Punkte (Studis, Tutoren)
 - Nacharbeiten im Dungeon: Abzug besser/einfacher/einheitlicher dokumentieren => Template?
+- Dungeon ist so "ausgeplätschert", kein richtiger Abschluss
+- Gruppenarbeit war teilweise problematisch (vermutlich zum ersten Mal Teamarbeit gefragt: erstes Semester nur Einzelabgaben?)
 
 
 
@@ -50,5 +52,13 @@
 - Repos als privates Repo in Organisation: Regeln "enforcen" => Bezahlaccount?
 - Bewertungskriterium freie Dungeon-Aufgabe: Lerninhalte angewendet/umgesetzt (Zuordnung von VL-Inhalten zu Punkten)
 - Kleinere freie Aufgaben oder "bis zu 10 Punkten"
-
+- Refactoring-Aufgabe als freie Aufgabe: Begründung des Refactorings und Umsetzung 
+  - nur 1x und für gesamtes Projekt/größeren Rahmen? => sonst lassen sich hier Punkte aufbauen, die man normal nicht bekommen kann
+- Peer-Feedback (Moderation! Kriterien! Leistungsschwache Studis können vielleicht nicht gute Reviews machen?)
+  - Verschiedene Runden:
+    - Teams stellen sich gegenseitig ihre Dungeons und Strukturen (oder ausgewählte Teile) vor
+    - Fremden Code lesen: Jede Gruppe bewertet (erklärt?) im Praktikum Codeteile einer anderen Gruppe (moderiert durch Tutoren), Review-Partner sind dabei
+- Klammer ums Janze: Abschlussveranstaltung, Event, freiwillig vs. Pflicht, im Semester vs. nach den Klausuren, Fachschaft/Grillen
+- Gruppenarbeit: Softskill-Workshop?
+- E-Assessment als Probe mit "echten" Aufgaben?
 
