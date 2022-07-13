@@ -31,6 +31,9 @@
 - Dungeon ist so "ausgeplätschert", kein richtiger Abschluss
 - Gruppenarbeit war teilweise problematisch (vermutlich zum ersten Mal Teamarbeit gefragt: erstes Semester nur Einzelabgaben?)
 - Vorteil der Zwischenprüfungen fällt weg, wenn eines der E-Assessments in Prüfungszeit liegt
+- Anforderungen recht komplex/kleinteilig (x Punkte aus y Pools, Javadoc, JUnit, ...): viele Richtlinien
+- Richtlinien zu schwer zu finden, Strukturen im Skript zu komplex => einfachere Strukturen (Anforderungen, Formulierungen)
+
 
 
 # Was war gut
@@ -39,6 +42,7 @@
 - Zwang, mit Git zu arbeiten
 - Dungeon, freie Aufgaben
 - Nacharbeiten im Dungeon 
+- Sortierung in Pools war schon hilfreich (aber vielleicht zu komplex)
 
 
 
