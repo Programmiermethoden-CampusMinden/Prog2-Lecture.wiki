@@ -4,4 +4,4 @@ Welcome to the Lecture wiki!
 * [Themen für PM](https://github.com/PM-Dungeon/Lecture/wiki/Themen)
 * [Deploy-to-Abgabe](https://github.com/PM-Dungeon/Lecture/wiki/Deploy-to-Abgabe)
 * [Lerntagebuch](https://github.com/PM-Dungeon/Lecture/wiki/Lerntagebuch)
-* [Lessons Learned S22](https://github.com/Programmiermethoden/PM-Lecture/wiki/Lessons-Learned-S22.md)
+* [Lessons Learned S22](https://github.com/Programmiermethoden/PM-Lecture/wiki/Lessons-Learned-S22)
