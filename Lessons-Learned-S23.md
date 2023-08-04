@@ -12,7 +12,7 @@
 # Besser nicht noch mal / Ändern, wenn möglich
 
 - Einstieg etwas "heftig": Komplettes Programm sofort ab Beginn
-
+- Peer-Feedback mit ILIAS: extra Termin nötig, Einzelabgabe nötig, keine wirkliche Handhabe für schlechte Reviews
 
 
 # Was war gut
@@ -29,4 +29,6 @@
 - Erste Woche: Teambuilding (im ersten Semester nur Einzelabgaben, die Studis kennen sich kaum untereinander
 - Langsamerer Einstieg im Praktikum: In der ersten richtigen Woche erstmal nur was Kleines zum Einstieg programmieren (kein Peer-Feedback, kein extra Konzept)
 - Klammer ums Janze: Abschlussveranstaltung, Event, freiwillig vs. Pflicht, im Semester vs. nach den Klausuren, Fachschaft/Grillen
+  - Prämierung des besten Dungeons (Wettbewerb, Spielen, Rating, Jury, Preis)
+  - Post Mortem nach den Prüfungen
 - Gruppenarbeit: Softskill-Workshop?
