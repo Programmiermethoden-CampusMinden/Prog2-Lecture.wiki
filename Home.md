@@ -5,3 +5,4 @@ Welcome to the Lecture wiki!
 * [Deploy-to-Abgabe](https://github.com/PM-Dungeon/Lecture/wiki/Deploy-to-Abgabe)
 * [Lerntagebuch](https://github.com/PM-Dungeon/Lecture/wiki/Lerntagebuch)
 * [Lessons Learned S22](https://github.com/Programmiermethoden/PM-Lecture/wiki/Lessons-Learned-S22)
+* [Lessons Learned S23](https://github.com/Programmiermethoden/PM-Lecture/wiki/Lessons-Learned-S23)
