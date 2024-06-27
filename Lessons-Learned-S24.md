@@ -57,6 +57,9 @@ Potentielle Aktionen:
 - Abwechslung zw. Einzelaufgaben und gemeinsamer Bearbeitung (größere Praxisaufgaben)
 - Aufgaben im Praktikum vor Ort bearbeiten in wechselnden Gruppen
 - Gemeinsames Gesamtprojekt - jede Person bearbeitet einen Teilaspekt, Integration am Ende des Semesters in Form eines Turnies o.ä. (?)
+- (Dev-) Dungeon stärker nutzen:
+    - Weitere (fachliche) Aufgaben ala @Flamtky
+    - (Teilweise) Wiederbelebung der Dungeon-Aufgaben aus Sommer 2022 und 2023 ala @AMatutat 
 - Einbeziehung von GitHub/GitLab: Jede Person *muss* ein Repo mit allen Bearbeitungen/Lösungen führen, Einbeziehung in Testat/Note
 
 
