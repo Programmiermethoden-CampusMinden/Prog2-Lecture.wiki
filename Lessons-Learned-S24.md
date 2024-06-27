@@ -8,9 +8,8 @@
 - Note: Termin1: Klausur 100P + Praktikum 10P (100%: 100P); Termin2: Klausur 100P (100%: 100P)
 
 
-# Erfahrungen (Dozent)
 
-
+# Erfahrungen
 
 ### Vorlesung
 
@@ -95,12 +94,15 @@ Potentielle Aktionen:
 
 
 
-# Gespräche mit Studis:
+# Gespräche mit Studis
 
 - Probleme in der Vorgängerveranstaltung PR1 - diese Personen haben sich nur "dazugesetzt" und nicht aktiv mitgemacht
 - Zu viele Veranstaltungen pro Semester - einige Studis schieben Veranstaltungen oder nehmen nur passiv teil
 - Vorlesungsmaterial "zu komplett": Die Videos erscheinen den Studis als ausreichend - keine Motivation, sich zur Veranstaltung zu begeben und dann noch aktiv mitzumachen.
 - Anwendungsbezug wurde auf einer Skala 1-5 nur mit "2" bewertet
 
+
+
+---
 
 => siehe auch https://github.com/Programmiermethoden-CampusMinden/Prog2-Lecture/issues/878
