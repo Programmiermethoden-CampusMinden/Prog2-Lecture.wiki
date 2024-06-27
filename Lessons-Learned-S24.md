@@ -8,26 +8,99 @@
 - Note: Termin1: Klausur 100P + Praktikum 10P (100%: 100P); Termin2: Klausur 100P (100%: 100P)
 
 
-# Erfahrungen
-
-- Vorbereitung Bielefelder Monsterjagd sehr aufwändig trotz vorhandener Quizzes
-- Kein direktes Feedback zu Ergebnissen der Bielefelder Monsterjagd möglich - deutliche Verzögerung
-- Teilnahme an VL (im Mittel): ca. 20 Personen anwesend, ca. 12..14 Personen aktiv (Monsterjagd, Challenges)
-- Teilnahme am Praktikum (im Mittel): ca. 12..14 Personen haben sich regelmäßig beteiligt
-- Vergleich: Anmeldung zur Prüfung ca. 36 Personen  
+# Erfahrungen (Dozent)
 
 
-# Besser nicht noch mal / Ändern, wenn möglich
 
-tbd
+### Vorlesung
+
+Der Jahrgang scheint ca. 36 Personen zu umfassen, wenn die Prüfungsanmeldung dafür ein Maßstab ist. Davon sind ca. 20..22 Personen regelmäßig in der Vorlesung gewesen, und von diesen haben sich 12..14 Personen aktiv beteiligt. Allerdings war die Vorlesung auch zu einer ziemlich frühen Uhrzeit (8 Uhr).
+
+Woher kommt dieses Verhältnis? 
+
+Gespräche mit Studis:
+
+- Probleme in der Vorgängerveranstaltung PR1 - diese Personen haben sich nur "dazugesetzt" und nicht aktiv mitgemacht
+- Zu viele Veranstaltungen pro Semester - einige Studis schieben Veranstaltungen oder nehmen nur passiv teil
+- Vorlesungsmaterial "zu komplett": Die Videos erscheinen den Studis als ausreichend - keine Motivation, sich zur Veranstaltung zu begeben und dann noch aktiv mitzumachen.
+- Anwendungsbezug wurde auf einer Skala 1-5 nur mit "2" bewertet
+ 
+Potentielle Aktionen:
+
+- Anwendungsbezug stärken: (Dev-) Dungeon als klammerndes Narrativ für die Themen der Veranstaltung nutzen
+    - Aufgaben und Probleme im Dungeon formulieren: Herunterladen u. Starten, Code-Analyse, Erweiterungen, Umbauten/Verbesserungen, ... => Semesterziel formulieren, Wochenziele herunterbrechen
+    - Themen und Sitzungen passend zum Narrativ sortieren 
+    - Motivation einzelner Bausteine/Sitzungen über die Wochenziele
+    - Lösen von (Teilen von) Wochenzielen mit einzelnen Bausteinen/Sitzungen: "Was habe ich gelernt, was kann ich jetzt, wie geht es weiter, Blick über Tellerrand (wo brauche ich das Gelernte noch)" 
+-  Material teilen in Vorbereitung/Selbststudium und gemeinsame Sitzung
+    - Vorbereitungsteil: Videos plus Text
+    - Gemeinsame Sitzung: nur Text (keine Videos)
+    - Fallstudie zum Thema überlegen und in gemeinsamer Sitzung vorstellen und von den Studis in Kleingruppen bearbeiten lassen
+    
+
+### Praktikum
+
+In der PO fehlte das Testat, dieses konnte leider erst Mitte des Semesters wieder ergänzt werden. Deshalb der Umweg über die Parcoursprüfung mit den 10 Punkten im Praktikum.
+
+Wir haben dieses Jahr die Einzelbearbeitung ausprobiert. Für ein bestandenes Blatt mussten mind. 60% der Aufgaben bearbeitet werden und im Praktikum vorgestellt werden.
+
+Im Mittel haben sich 12..14 Personen regelmäßig aktiv beteiligt.
+
+Beobachtungen:
+
+- Aufgaben waren abwechslungsreich, es gab Dungeon-Aufgaben und dedizierte fachliche Aufgaben
+- Umfang der praktischen Aufgaben war angepasst auf die Einzelbearbeitung entsprechend gering
+- Vorstellung und Diskussion in kleineren Gruppen kann gut funktionieren, wenn das Personal das entsprechend unterstützt - leider sehr große Unterschiede bei den Tutoren
+
+Potentielle Aktionen:
+
+- Praktikum über Testat oder sogar wieder als eigenständige Note (Achtung: Zeit reicht dafür im Praktikum nicht wirklich!)
+- Abwechslung zw. Einzelaufgaben und gemeinsamer Bearbeitung (größere Praxisaufgaben)
+- Aufgaben im Praktikum vor Ort bearbeiten in wechselnden Gruppen
+- Gemeinsames Gesamtprojekt - jede Person bearbeitet einen Teilaspekt, Integration am Ende des Semesters in Form eines Turnies o.ä. (?)
+- Einbeziehung von GitHub/GitLab: Jede Person *muss* ein Repo mit allen Bearbeitungen/Lösungen führen, Einbeziehung in Testat/Note
 
 
-# Was war gut
+### Prüfungsform
 
-tbd
+Mangels Testat wurde eine Parcoursprüfung durchgeführt. Der Notenspiegel wurde im Vorfeld festgelegt: Termin1: Klausur 100P + Praktikum 10P (100%: 100P); Termin2: Klausur 100P (100%: 100P).
+
+Beobachtungen:
+
+- Deutlich angenehmeres Arbeitsklima als bei wöchentlichen Abgaben mit Note; deutlich weniger Prüfungsstress
+- Studis im zweiten Semester sind noch stark belohnungsorientiert: Die Pflicht ist wichtig, dann eine Note, und die Erweiterung des eigenen Wissens steht bei vielen ganz weit hinten in der Prioritätenliste
+
+Potentielle Aktionen:
+
+- Prüfungsform: Klausur + Testat 
+    - Wenig Prüfungsstress
+    - Testat klappt nur so richtig bei Einzelbearbeitung => Gruppenaufgaben im Praktikum vor Ort?
+- Prüfungsform: Performanzprüfung
+    - Jedes Praktikum zählt wie eine Prüfung => deutlich mehr Prüfungsstress
+    - Studis sind aber deutlich motivierter, regelmäßig aktiv zu werden 
 
 
-# Ideensammlung
+### Monsterjagd
 
-tbd
+Die Monsterjagd ist extrem ansprechend gemacht. Allerdings fehlt hier (a) ein gutes Narrativ (die Defaultstory passt nicht zum Modul), (b) braucht es deutlich bessere Aufgaben, die aber automatisiert korrigierbar sind, und (c) fehlt ein echter Gamifizierungsaspekt (Badges, Belohnung, ...). 
 
+Kein direktes Feedback zu Ergebnissen der Bielefelder Monsterjagd möglich - deutliche Verzögerung wg. manueller Auswertung und Aktualisierung (=> ILIAS-basiert).
+
+Die Vorbereitung der Bielefelder Monsterjagd war sehr aufwändig trotz vorhandener Quizzes.
+
+Potentielle Aktionen:
+
+- Bessere Aufgaben überlegen
+- Prinzip der Monsterjagd in den DevDungeon übertragen => nur noch ein Tool(?!)
+
+
+
+# Gespräche mit Studis:
+
+- Probleme in der Vorgängerveranstaltung PR1 - diese Personen haben sich nur "dazugesetzt" und nicht aktiv mitgemacht
+- Zu viele Veranstaltungen pro Semester - einige Studis schieben Veranstaltungen oder nehmen nur passiv teil
+- Vorlesungsmaterial "zu komplett": Die Videos erscheinen den Studis als ausreichend - keine Motivation, sich zur Veranstaltung zu begeben und dann noch aktiv mitzumachen.
+- Anwendungsbezug wurde auf einer Skala 1-5 nur mit "2" bewertet
+
+
+=> siehe auch https://github.com/Programmiermethoden-CampusMinden/Prog2-Lecture/issues/878
