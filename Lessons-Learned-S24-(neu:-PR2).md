@@ -1,5 +1,7 @@
 # Rahmenbedingungen
 
+erstmalige Durchführung als neue Veranstaltung "Programmieren 2" mit deutlich reduziertem Umfang im Vergleich zu "Programmiermethoden"
+
 - Vorlesung: Flipped-Classroom (Videos, Quizzes ILIAS, Sprechstunden per Zoom, Challenges in Live-Sitzung, Bielefelder Monsterjagd in Live-Sitzung)
 - Praktikum: 
   - 10 Blätter, Einzelbearbeitung, Mix aus DevDungeon und direkten fachlichen Aufgaben
@@ -94,6 +96,7 @@ Potentielle Aktionen:
 
 - Bessere Aufgaben überlegen
 - Prinzip der Monsterjagd in den DevDungeon übertragen => nur noch ein Tool(?!)
+- Monsterjagd zu kleinem Anteil zur Note hinzunehmen (oft sieht man für Beteiligung im Classroom sowas wie 10% der Note)
 
 
 
