@@ -82,6 +82,9 @@ Potentielle Aktionen:
 - Prüfungsform: Performanzprüfung
     - Jedes Praktikum zählt wie eine Prüfung => deutlich mehr Prüfungsstress
     - Studis sind aber deutlich motivierter, regelmäßig aktiv zu werden 
+- Testat für Praktikum (x aus y Blättern bestanden) und Vorlesung (x aus y Quizzes bestanden)
+    - Motivation für kontinuierliches Arbeiten und Vorbereitung vor der Vorlesung
+    - Check: ist das eine Anwesenheitspflicht, darf das so?
 
 
 ### Monsterjagd
