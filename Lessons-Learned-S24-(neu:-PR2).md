@@ -37,7 +37,13 @@ Potentielle Aktionen:
     - Vorbereitungsteil: Videos plus Text
     - Gemeinsame Sitzung: nur Text (keine Videos)
     - Fallstudie zum Thema überlegen und in gemeinsamer Sitzung vorstellen und von den Studis in Kleingruppen bearbeiten lassen
-    
+- Aufbau der Sitzungen: 
+    1. Lernstandskontrolle/Fragen zum Material
+    2. Problem vorstellen und gemeinsam analysieren
+    3. Lösungsweg anhand Vorlesungsmaterial gemeinsam angehen
+    4. Kleingruppen an erweiterten Problemstellungen arbeiten lassen (Hands-on-Approach)
+    5. Zusammenfassung/Ausblick (Was haben wir heute gelernt)
+
 
 ### Praktikum
 
