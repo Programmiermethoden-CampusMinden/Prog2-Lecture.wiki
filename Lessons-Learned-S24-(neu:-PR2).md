@@ -22,10 +22,12 @@ Woher kommt dieses Verhältnis?
 Gespräche mit Studis:
 
 - Probleme in der Vorgängerveranstaltung PR1 - diese Personen haben sich nur "dazugesetzt" und nicht aktiv mitgemacht
-- Zu viele Veranstaltungen pro Semester - einige Studis schieben Veranstaltungen oder nehmen nur passiv teil
+- Zu viele Veranstaltungen pro Semester, zu hoher Workload insgesamt 
+    - viele Studis schieben Veranstaltungen oder nehmen nur passiv teil
+    - Umfrage: Workload in PR2: VL 1-2h, P 2-4h (passt eigentlich)
 - Vorlesungsmaterial "zu komplett": Die Videos erscheinen den Studis als ausreichend - keine Motivation, sich zur Veranstaltung zu begeben und dann noch aktiv mitzumachen.
-- Anwendungsbezug wurde auf einer Skala 1-5 nur mit "2" bewertet
-- Probleme mit selbstaktivem Arbeiten, Wunsch nach herkömmlicher Bespaßung mit passiver Teilnahme geäußert
+- Anwendungsbezug wurde auf einer Skala 1-5 nur mit "2" bewertet (zentrale Umfrage)
+- Schwierigkeiten mit selbstaktivem Arbeiten (insb. Flipped Classroom), Wunsch nach herkömmlicher Vorlesung mit passiver Teilnahme
  
 Potentielle Aktionen:
 
