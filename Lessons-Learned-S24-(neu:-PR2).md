@@ -123,6 +123,7 @@ Potentielle Aktionen:
 ### Sonst
 
 Wunsch nach PDF für Übungsblätter und Skript
+Wunsch nach Links ins ILIAS direkt im ILIAS (nicht nur im Skript)
 
 Potentielle Aktionen:
 
@@ -131,6 +132,7 @@ Potentielle Aktionen:
 - Anbieten der einzelnen Sitzungen als PDF
 - Anbieten des gesamten Skripts als PDF
 - Anbieten als GH-Markdown-Vorschau im Repo
+- Links ins ILIAS (Abgaben, Umfragen, ...) zusätzlich direkt im ILIAS
 
 
 
