@@ -44,9 +44,9 @@ Potentielle Aktionen:
     - => Alternativ: Anschauen der Videos oder Durchlesen der Skripte vor der Sitzung einfordern, in der Sitzung das Thema am Fallbeispiel praktisch erörtern (gemeinsam, Kleingruppen)
 - Aufbau der Sitzungen: 
     1. Lernstandskontrolle/Fragen zum Material
-    2. Problem vorstellen und gemeinsam analysieren
-    3. Lösungsweg anhand Vorlesungsmaterial gemeinsam angehen
-    4. Kleingruppen an erweiterten Problemstellungen arbeiten lassen (Hands-on-Approach)
+    2. Fallstudie vorstellen und gemeinsam analysieren
+    3. Lösungsweg anhand Vorlesungsmaterial gemeinsam angehen ("freihändige Mini-Vorlesung")
+    4. Kleingruppen aufbauenden Problemstellungen arbeiten lassen (Hands-on-Approach)
     5. Zusammenfassung/Ausblick (Was haben wir heute gelernt)
 
 
