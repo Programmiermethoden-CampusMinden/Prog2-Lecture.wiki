@@ -28,15 +28,16 @@ Gespräche mit Studis:
  
 Potentielle Aktionen:
 
-- Anwendungsbezug stärken: (Dev-) Dungeon als klammerndes Narrativ für die Themen der Veranstaltung nutzen
+- Anwendungsbezug weiter stärken: (Dev-) Dungeon als klammerndes Narrativ für die Themen der Veranstaltung nutzen
     - Aufgaben und Probleme im Dungeon formulieren: Herunterladen u. Starten, Code-Analyse, Erweiterungen, Umbauten/Verbesserungen, ... => Semesterziel formulieren, Wochenziele herunterbrechen
     - Themen und Sitzungen passend zum Narrativ sortieren 
     - Motivation einzelner Bausteine/Sitzungen über die Wochenziele
+    - Fallstudie zum Thema überlegen und in gemeinsamer Sitzung vorstellen und von den Studis in Kleingruppen bearbeiten lassen
     - Lösen von (Teilen von) Wochenzielen mit einzelnen Bausteinen/Sitzungen: "Was habe ich gelernt, was kann ich jetzt, wie geht es weiter, Blick über Tellerrand (wo brauche ich das Gelernte noch)" 
--  Material teilen in Vorbereitung/Selbststudium und gemeinsame Sitzung
+-  Material teilen in Vorbereitung/Selbststudium und gemeinsame Sitzung (?)
     - Vorbereitungsteil: Videos plus Text
     - Gemeinsame Sitzung: nur Text (keine Videos)
-    - Fallstudie zum Thema überlegen und in gemeinsamer Sitzung vorstellen und von den Studis in Kleingruppen bearbeiten lassen
+    - => Alternativ: Anschauen der Videos oder Durchlesen der Skripte vor der Sitzung einfordern, in der Sitzung das Thema am Fallbeispiel praktisch erörtern (gemeinsam, Kleingruppen)
 - Aufbau der Sitzungen: 
     1. Lernstandskontrolle/Fragen zum Material
     2. Problem vorstellen und gemeinsam analysieren
@@ -58,6 +59,7 @@ Beobachtungen:
 - Aufgaben waren abwechslungsreich, es gab Dungeon-Aufgaben und dedizierte fachliche Aufgaben
 - Umfang der praktischen Aufgaben war angepasst auf die Einzelbearbeitung entsprechend gering
 - Vorstellung und Diskussion in kleineren Gruppen kann gut funktionieren, wenn das Personal das entsprechend unterstützt - leider sehr große Unterschiede bei den Tutoren
+- Link zur Abgabe im ILIAS war nur im Skript (hat einige verwirrt)
 
 Potentielle Aktionen:
 
@@ -69,6 +71,7 @@ Potentielle Aktionen:
     - Weitere (fachliche) Aufgaben ala @Flamtky
     - (Teilweise) Wiederbelebung der Dungeon-Aufgaben aus Sommer 2022 und 2023 ala @AMatutat 
 - Einbeziehung von GitHub/GitLab: Jede Person *muss* ein Repo mit allen Bearbeitungen/Lösungen führen, Einbeziehung in Testat/Note
+- Link zur Abgabe direkt auch im ILIAS sichtbar machen
 
 
 ### Prüfungsform
@@ -101,11 +104,29 @@ Kein direktes Feedback zu Ergebnissen der Bielefelder Monsterjagd möglich - deu
 
 Die Vorbereitung der Bielefelder Monsterjagd war sehr aufwändig trotz vorhandener Quizzes.
 
+Feedback Studis: 
+- Es gab keine Punkte, also "lohnt" sich der Aufwand der Bearbeitung nicht.
+- Aufgaben ala "E-Trainings" in Mathe permanent anbieten
+
 Potentielle Aktionen:
 
 - Bessere Aufgaben überlegen
 - Prinzip der Monsterjagd in den DevDungeon übertragen => nur noch ein Tool(?!)
 - Monsterjagd zu kleinem Anteil zur Note hinzunehmen (oft sieht man für Beteiligung im Classroom sowas wie 10% der Note)
+- Deutlichere Kommunikation: Aufgaben dienen zur Kontrolle des Lernfortschritts und nicht zum Lernen an sich; zeitnahe Beschäftigung mit den Veranstaltungsthemen erforderlich/gewünscht, deshalb zeitliche Zugriffsbeschränkung
+
+
+### Sonst
+
+Wunsch nach PDF für Übungsblätter und Skript
+
+Potentielle Aktionen:
+
+- Bekanntmachen der in der Webseite eingebauten Print-Funktion
+- Anbieten der Übungsblätter als PDF
+- Anbieten der einzelnen Sitzungen als PDF
+- Anbieten des gesamten Skripts als PDF
+- Anbieten als GH-Markdown-Vorschau im Repo
 
 
 
@@ -115,6 +136,7 @@ Potentielle Aktionen:
 - Zu viele Veranstaltungen pro Semester - einige Studis schieben Veranstaltungen oder nehmen nur passiv teil
 - Vorlesungsmaterial "zu komplett": Die Videos erscheinen den Studis als ausreichend - keine Motivation, sich zur Veranstaltung zu begeben und dann noch aktiv mitzumachen.
 - Anwendungsbezug wurde auf einer Skala 1-5 nur mit "2" bewertet
+
 
 
 
