@@ -25,9 +25,11 @@ Gespräche mit Studis:
 - Zu viele Veranstaltungen pro Semester - einige Studis schieben Veranstaltungen oder nehmen nur passiv teil
 - Vorlesungsmaterial "zu komplett": Die Videos erscheinen den Studis als ausreichend - keine Motivation, sich zur Veranstaltung zu begeben und dann noch aktiv mitzumachen.
 - Anwendungsbezug wurde auf einer Skala 1-5 nur mit "2" bewertet
+- Probleme mit selbstaktivem Arbeiten, Wunsch nach herkömmlicher Bespaßung mit passiver Teilnahme geäußert
  
 Potentielle Aktionen:
 
+- Studierende an aktives Studium heranführen
 - Anwendungsbezug weiter stärken: (Dev-) Dungeon als klammerndes Narrativ für die Themen der Veranstaltung nutzen
     - Aufgaben und Probleme im Dungeon formulieren: Herunterladen u. Starten, Code-Analyse, Erweiterungen, Umbauten/Verbesserungen, ... => Semesterziel formulieren, Wochenziele herunterbrechen
     - Themen und Sitzungen passend zum Narrativ sortieren 
