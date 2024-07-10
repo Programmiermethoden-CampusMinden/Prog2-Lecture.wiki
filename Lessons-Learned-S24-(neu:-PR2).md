@@ -114,10 +114,11 @@ Feedback Studis:
 
 Potentielle Aktionen:
 
-- Bessere Aufgaben überlegen
+- Bessere Aufgaben überlegen: mit den Mitteln von ILIAS nur schwierig (automatische Korrektur!)
 - Prinzip der Monsterjagd in den DevDungeon übertragen => nur noch ein Tool(?!)
 - Monsterjagd zu kleinem Anteil zur Note hinzunehmen (oft sieht man für Beteiligung im Classroom sowas wie 10% der Note)
 - Deutlichere Kommunikation: Aufgaben dienen zur Kontrolle des Lernfortschritts und nicht zum Lernen an sich; zeitnahe Beschäftigung mit den Veranstaltungsthemen erforderlich/gewünscht, deshalb zeitliche Zugriffsbeschränkung
+- Repo mit CI und Tests als Coding-Kata aufbauen (Studis können sich das forken und beliebig oft bearbeiten, auch zum Lernen/Vertiefen)
 
 
 ### Sonst
@@ -130,7 +131,7 @@ Potentielle Aktionen:
 - Bekanntmachen der in der Webseite eingebauten Print-Funktion
 - Anbieten der Übungsblätter als PDF
 - Anbieten der einzelnen Sitzungen als PDF
-- Anbieten des gesamten Skripts als PDF
+- Anbieten des gesamten Skripts als PDF(!, "Lehrbuch")
 - Anbieten als GH-Markdown-Vorschau im Repo
 - Links ins ILIAS (Abgaben, Umfragen, ...) zusätzlich direkt im ILIAS
 
